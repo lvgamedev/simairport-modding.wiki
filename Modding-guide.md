@@ -4,6 +4,6 @@ For a basic understanding of how SimAirport will load your mod and for a basic s
 
 Currently supported are 4 "mod categories":
 - [Placeables](https://github.com/lvgamedev/simairport-modding/wiki/Placeables) - Custom placeable objects, defined by a json file.
-- Scripts - Custom C# code for advanced mods that can change the games behavior.
+- [Scripts](https://github.com/lvgamedev/simairport-modding/wiki/Scripts) - Custom C# code for advanced mods that can change the games behavior.
 - Textures - Any jpg or png to load with the game, can be used in scripts, placeables or to override existing textures.
 - I18n - Internationalization to add translation to your mod.
