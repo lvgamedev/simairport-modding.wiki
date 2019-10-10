@@ -16,11 +16,15 @@ The name of the xml file will determine which language the xml is used for (e.g.
 
 The xml file can be structured as you want, the only limitation is duplication, it is not possible to "overwrite" another key! If your xml contains a key that another mod already added or the game already uses in the base translation your mod may fail to load!
 
+It is recommended to have your name as the root node, this ensures that no key will be the same between two mods!
+
 Example mod xml:
 ```
-<MyMod>
-    <myBenchCustomName>Super bench</myBenchCustomName>
-</MyMod>
+<Olaf>
+    <MyMod>
+         <myBenchCustomName>Super bench</myBenchCustomName>
+    </MyMod>
+<Olaf>
 ```
 
 The key for this example bench would be `MyMod.myBenchCustomName`.
