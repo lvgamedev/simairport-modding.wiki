@@ -6,7 +6,7 @@ You can access the i18n system with two methods.
 
 In both cases you'll have to specify what key you want to get. A key is defined by the path to the node separated by dots '.'.
 
-For example, the Bnech object's i18n is found in the Entities.xml and it's key is "Entities.Objects.Bench.name", this describes how to get to the actual string inside the xml file.
+For example, the Bnech object's i18n is found in the Entities.xml and it's key is `Entities.Objects.Bench.name`, this describes how to get to the actual string inside the xml file.
 
 # Custom I18n
 
