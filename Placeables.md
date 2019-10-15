@@ -14,6 +14,8 @@ For a list of component configs including examples see the [Component Configs li
 
 There's a lot of configurable stuff in a placeable, we'll provide some information on the complicated ones (something like "CreatePrice" should be rather self explanatory).
 
+Make sure that your placeable has a unique "path" value, this can be pretty much anything but is important for the game for loading, saving and finding the correct placeable, if another mod has a placeable with the same path it'll fail to load and may cause more issues downstream!
+
 ## DisplayCategories
 
 List describing under which UI categories your placeable may be found.
@@ -50,3 +52,33 @@ This is a list given using the names of the admin stuff you need. E.g. "CFO", "C
 
 Which category your items cost should fall under, this can only be one category.
 
+```
+Undefined      = 0
+Bank           = 1
+Infrastructure = 2
+Staff          = 3
+Retail         = 4
+Terminal_Fees  = 5
+Runway_Fees    = 6
+Airline_Fees   = 7
+Land_Purchase  = 8
+Transportation = 9
+Materials      = 10
+Research       = 11
+Cheat          = 12
+Fuel           = 13
+Taxes          = 14
+Maintenance    = 15
+Advertising    = 16
+Grant          = 17
+```
+
+## Properties
+
+## BlockedBy
+
+## Facing configuration
+
+### Marker configuration
+
+### Sprite configuration
