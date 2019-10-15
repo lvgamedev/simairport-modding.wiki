@@ -24,7 +24,7 @@ This means the local folder should be used for making mods.
 
 # Making your folder ready for Steam
 
-For the ones of you who'd like to use the SteamCMD for uploading workshop items and not rely on the Game this section will provide the basic information you'll need.
+For the ones of you who'd like to use the SteamCMD for uploading workshop items and not rely on the Game, this section will provide the basic information you'll need.
 
 Requirements:
 - SteamCMD
