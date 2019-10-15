@@ -1,4 +1,4 @@
-# Example placeable
+## Example placeable
 
 A rather expensive Bench with partially custom I18n and one custom Sprite.
 
