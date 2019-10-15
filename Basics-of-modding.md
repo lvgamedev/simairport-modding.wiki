@@ -11,7 +11,7 @@ Currently you can add the following folders to your mod folder:
 - "scripts" for code mods and
 - "textures" for textures.
 
-You can mix and match the folders you need and no folder has to exist, if you only add a code mod you may only need the scripts folder, if you add a placeable you may need the placeable folder, the texture folder for graphics and the i18n folder for custom translation (including English if no existing key works out for you).
+You can mix and match the folders you need, but no folder has to exist. For example, if you only add a code mod, then you only need the scripts folder. To add placeable objects you may need the placeable folder, the texture folder for graphics and the i18n folder for custom translation (including English if no existing key works out for you).
 
 # Where to put a mod
 
