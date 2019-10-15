@@ -109,6 +109,12 @@ This uses the same list as the properties list does.
 
 Since SimAirport is 2D and not 1D you may want to configure different facings for your object, to do so you'll have to change the facing configuration of your placeable.
 
+There's two important parts to your facing configuration:
+- The rotation type telling the game how many rotations your object has.
+- The facing configs (frontFacing, backFacing, leftFacing, rightFacing) containing the information.
+
+The facing config is further divided in two components, the marker configuration and the sprite configuration. You can have as many sprite and marker configs as you'd like for your object.
+
 ### Rotate type
 
 Rotate types set how many rotations are needed to completely represent an object from all sides, some simple placeables may look the same from all sides, some may need a custom config for all sides.
@@ -125,4 +131,23 @@ NotUsed = 3
 
 ### Marker configuration
 
+The marker configuration is one of the stronger parts of your placeable, for simple decorative objects it can be ignored but as soon as you need interaction with any in game agent (be it a road vehicle or a passenger) you'll have to add a marker to tell them where an action should be done.
+
+Worth of note on the marker configuration are three important properties:
+- ReceiverType, letting the game know what agent this marker is for
+- tag, a short name for the marker which may enable further capabilities
+- blocksConstruction, whether or not this marker blocks construction, this also works if the marker is outside the bounding box of the placeable
+
+List of ReceiverTypes:
+```
+Any = 0
+StaffOnly = 1
+PaxOnly = 2
+PositionOnly = 3
+```
+
 ### Sprite configuration
+
+Sprite configuration is rather simple, you'll need to set a sprite name for the "sprite" property, this can be a game sprite or a mod sprite.
+
+You have some additional settings like the local position and rotation - you'll need those if you use more than one Sprite on your object or just want to move your sprite around a little, not conforming to the default grid.
