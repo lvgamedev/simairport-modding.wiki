@@ -75,9 +75,53 @@ Grant          = 17
 
 ## Properties
 
+The properties list describes some basic validations or other properties of your object that are too simple for a component config.
+
+The most important properties:
+
+```
+Wall = 0
+StaticObject = 1
+Outdoors = 2
+Indoors = 3
+SecureArea = 4
+NonSecureArea = 5
+UtilityNetworkProducer = 6
+UtilityNetworkConsumer = 7
+OnSurface = 8
+AttachToWall = 9
+Road = 12
+TutorialVisible = 18
+InvalidDoorPosition = 21
+EnclosedSpace = 22
+AllowTaxiwayProximity = 28
+AboveGround = 30
+OnRoads = 31
+```
+
 ## BlockedBy
 
+Same as properties but instead of a requirement this will mean your placeable cannot be placed on the chosen value.
+
+This uses the same list as the properties list does.
+
 ## Facing configuration
+
+Since SimAirport is 2D and not 1D you may want to configure different facings for your object, to do so you'll have to change the facing configuration of your placeable.
+
+### Rotate type
+
+Rotate types set how many rotations are needed to completely represent an object from all sides, some simple placeables may look the same from all sides, some may need a custom config for all sides.
+
+```
+None = 4   | No rotation.
+Type1 = 0  | 1 Sprite - Front
+Type2 = 2  | 2 Sprites - Front, Left                : Right is obtained by flipping Left horizontally. Back is the same as Front.
+Type3 = 1  | 3 Sprites - Front, Left, Back          : Right is obtained by flipping Left horizontally.
+Type4 = 5  | 4 Sprites - Front, Left, Back, Right
+NotUsed = 3
+NotUsed = 3
+```
 
 ### Marker configuration
 
