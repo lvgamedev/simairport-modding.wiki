@@ -35,6 +35,6 @@ If you think there's a proxy missing or a proxy needs an additional method for y
 - Map: Information about the map. *
 - I18n: Access to the I18n system for translation. *
 
-* Will be in the next edge deploy
+*Will be in the next edge deploy
 
 ## Upcoming / Planned proxies
