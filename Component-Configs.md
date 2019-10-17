@@ -51,3 +51,45 @@ All     = 2
       "type": 0
     }
 ```
+
+## Effect Emitter
+
+Emits a need (like boredom or information) to the by-standing pax.
+
+Effect types:
+```
+Environment = 0
+Information = 1
+```
+
+```
+    {
+      "$type": "POConfig_Emitter, Assembly-CSharp",
+      "affects": 1,
+      "intensity": 0.35,
+      "distance": 7,
+      "isExponential": false,
+      "minAngle": 10.0,
+      "maxAngle": 170.0,
+      "dualDirection": true
+    }
+```  
+
+## Information Utility
+
+Marks this object as viable for information gathering, does not actually give information need - see Effect emitter above.
+
+```
+    {
+      "$type": "POConfig_InformationUtility, Assembly-CSharp",
+      "isUsedDirectly": false,
+      "isXL": false,
+      "TimingDisplayCategory": 7,
+      "acceptsQueueGeometry": false,
+      "queueEnabled": true,
+      "concurrency": 5,
+      "staffLimit": -1,
+      "workSortOrder": 100,
+      "requiresStaffType": 0
+    }
+```
