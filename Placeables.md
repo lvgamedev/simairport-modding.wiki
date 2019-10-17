@@ -105,6 +105,26 @@ Same as properties but instead of a requirement this will mean your placeable ca
 
 This uses the same list as the properties list does.
 
+## StaffRequired
+
+This property will tell the game which staff type is needed to man this object (it is **not** the amount of workers needed).
+
+Available staff types:
+```
+None = 0
+Workman = 1
+LuggageCar = 2
+FuelTruck = 3
+Janitor = 5
+Staff = 6
+Security = 7
+Vendor = 8
+Admin = 9
+Kiosk = 10
+Chef = 11
+ApronBus = 12
+```
+
 ## Facing configuration
 
 Since SimAirport is 2D and not 1D you may want to configure different facings for your object, to do so you'll have to change the facing configuration of your placeable.
