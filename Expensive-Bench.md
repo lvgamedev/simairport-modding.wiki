@@ -280,6 +280,7 @@ A rather expensive Bench with partially custom I18n and one custom Sprite.
     ]
   },
   "_i18nNameKey": "Olaf.ExpensiveBench.name",
-  "_i18nDescKey": "Entities.Objects.Bench.description"
+  "_i18nDescKey": "Entities.Objects.Bench.description",
+  "name": "ExpensiveBench"
 }
 ```
