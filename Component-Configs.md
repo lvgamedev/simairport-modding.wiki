@@ -15,9 +15,28 @@ Marks the object as available for resting / sitting (e.g. a bench).
     }
 ```
 
-## Ticketing desk
+## Ticketing utility
 
 Your object can give tickets to passengers, helpful for going to security.
+
+```
+    {
+      "$type": "POConfig_TicketingUtility, Assembly-CSharp",
+      "TimingDisplayCategory": 1,
+      "acceptsQueueGeometry": false,
+      "queueEnabled": true,
+      "concurrency": 1,
+      "staffLimit": -1,
+      "workSortOrder": 100,
+      "requiresStaffType": 0,
+      "name": "TicketingUtility",
+      "hideFlags": 0
+    }
+```
+
+## Ticketing desk
+
+This is an advanced version of the ticketing utility, it requires to have a UtilityNetwork component on the placeable!
 
 ```
     {
