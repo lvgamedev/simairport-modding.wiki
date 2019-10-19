@@ -28,9 +28,7 @@ Your object can give tickets to passengers, helpful for going to security.
       "concurrency": 1,
       "staffLimit": -1,
       "workSortOrder": 100,
-      "requiresStaffType": 0,
-      "name": "TicketingUtility",
-      "hideFlags": 0
+      "requiresStaffType": 0
     }
 ```
 
