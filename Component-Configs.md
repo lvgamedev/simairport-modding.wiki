@@ -55,6 +55,8 @@ The utility network component is used to add ports to your placeable like fuel a
 
 To know where the port should be in the world the component will use the markers starting with `na.`. For a consumer you do `na.consumer`, producer is `na.producer` and h2h is `na.h2h`. For a fuel port use `na.none` and type = 1.
 
+The marker that is used as endpoint also has to be changed to receiverType 3, otherwise it'll not count as endpoint!
+
 Types of ports:
 ```
 Baggage = 0
