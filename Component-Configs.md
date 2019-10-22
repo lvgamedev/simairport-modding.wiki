@@ -112,3 +112,19 @@ Marks this object as viable for information gathering, does not actually give in
       "requiresStaffType": 0
     }
 ```
+
+## RunwayUpgrade
+
+Sets your placeable as a runway upgrade that can be placed either exactly on the runway `"requiresRunwayPlacement": true` or off the runway with a distance of `maxDistance` and may be placed only once per runway if set to unique.
+
+Note: If your placeable should be possible to build more than once per runway but only a limited amount you can also use the maxAllowed property of your placeable.
+
+```
+    {
+      "$type": "POConfig_RunwayUpgrade, Assembly-CSharp",
+      "maxDistance": 15,
+      "isUnique": true,
+      "requiresRunwayPlacement": false
+    }
+
+```
