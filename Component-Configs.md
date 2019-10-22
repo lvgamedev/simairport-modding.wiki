@@ -128,3 +128,63 @@ Note: If your placeable should be possible to build more than once per runway bu
     }
 
 ```
+
+## TrashContainer
+
+Marks your placeable to store trash, needed for garbage bins or dumpsters.
+
+```
+    {
+      "$type": "POConfig_TrashContainer, Assembly-CSharp"
+    }
+```
+
+## TrashUtility
+
+Marks your placeable as "drain" for trash, pax can dump stuff here.
+
+```
+    {
+      "$type": "POConfig_TrashUtility, Assembly-CSharp",
+      "TimingDisplayCategory": 9,
+      "acceptsQueueGeometry": false,
+      "queueEnabled": false,
+      "concurrency": 10,
+      "staffLimit": -1,
+      "workSortOrder": 100,
+      "requiresStaffType": 0
+    }
+```
+
+## VendingUtility
+
+Adds the ability to sell stuff (drinks or food mainly).
+
+```
+    {
+      "$type": "POConfig_VendingMachine, Assembly-CSharp",
+      "RevenuePerUsage": 5.0,
+      "IsVendingMachine": true,
+      "sellsDrinks": true
+    }
+
+```
+
+## HungerUtility
+
+Marks your placeable as viable for getting food, needs a VendingUtility to actually sell it.
+
+```
+    {
+      "$type": "POConfig_HungerUtility, Assembly-CSharp",
+      "foodType": [],
+      "TimingDisplayCategory": 6,
+      "acceptsQueueGeometry": false,
+      "queueEnabled": true,
+      "concurrency": 1,
+      "staffLimit": -1,
+      "workSortOrder": 100,
+      "requiresStaffType": 0
+    },
+
+```
