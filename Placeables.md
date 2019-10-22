@@ -36,6 +36,25 @@ Baggage     = 110
 Food        = 120
 ```
 
+## TimingDisplayCategory
+
+The category your object should fall into when pax use it.
+
+```
+Uncategorized = 0
+Ticketing = 1
+Security = 2
+Restroom = 3
+Rest = 4
+Boarding = 5
+Hunger = 6
+Information = 7
+Money = 8
+Garbage = 9
+Bored = 10
+LeaveAirport = 11
+```
+
 ## RequiredLevels
 
 A list of tech tree levels that are needed to unlock your placeable.
