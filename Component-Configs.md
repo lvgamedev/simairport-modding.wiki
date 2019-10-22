@@ -185,6 +185,6 @@ Marks your placeable as viable for getting food, needs a VendingUtility to actua
       "staffLimit": -1,
       "workSortOrder": 100,
       "requiresStaffType": 0
-    },
+    }
 
 ```
