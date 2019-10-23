@@ -188,3 +188,21 @@ Marks your placeable as viable for getting food, needs a VendingUtility to actua
     }
 
 ```
+
+## GateAgentDesk
+
+Let's pax use this placeable as a way to board a plane.
+
+```
+    {
+      "$type": "POConfig_GateAgentDesk, Assembly-CSharp",
+      "TimingDisplayCategory": 5,
+      "acceptsQueueGeometry": true,
+      "queueEnabled": true,
+      "concurrency": 2,
+      "staffLimit": -1,
+      "workSortOrder": 90,
+      "requiresStaffType": 0
+    }
+
+```
