@@ -8,4 +8,4 @@ Currently supported are 6 "mod categories":
 - [Textures](https://github.com/lvgamedev/simairport-modding/wiki/Textures) - Any jpg or png to load with the game, can be used in scripts, placeables or to override existing textures.
 - [I18n](https://github.com/lvgamedev/simairport-modding/wiki/Internationilization) - Internationalization to add translation to your mod.
 - [TerrainTool](https://github.com/lvgamedev/simairport-modding/wiki/TerrainTool) - A tool to lay custom wall-like structures or floors.
-- ConstructionMaterial - Defines a piece of floor or structure to be used in a TerrainTool.
+- [ConstructionMaterial](https://github.com/lvgamedev/simairport-modding/wiki/ConstructionMaterial) - Defines a piece of floor or structure to be used in a TerrainTool.
