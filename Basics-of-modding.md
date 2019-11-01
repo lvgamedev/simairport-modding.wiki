@@ -31,7 +31,7 @@ Requirements:
 - Some text editor (Notepad++, VSCode, Sublime ... whatever you like; if you use vim don't ask me how to exit it though).
 - A mod (preferably your mod) you want to publish
 
-If you want to present your mod you can add a preview image, according to Steam it should be "square, and at least 195px by 195px", it can have any name you want. *I tried to figure out what formats are supported but wasn't able to find any docs for it on Steam (png and jpg seem to work fine though).
+If you want to present your mod you can add a preview image. The preview image can be any size (preferably anything 16:9) and cannot exceed 1mb but can have any name you want. *I tried to figure out what formats are supported but wasn't able to find any docs for it on Steam (png and jpg seem to work fine though).
 
 Add a new file to your mod folder, on the same level as all the other folders are.
 The file will be `<ModName>.vdf` (replace <ModName> with your mods name) and make sure it's not named `<ModName>.vdf.txt`, depending on the OS you use the extension may be missing!
