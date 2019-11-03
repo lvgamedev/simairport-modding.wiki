@@ -206,3 +206,18 @@ Lets pax use this placeable as a way to board a plane.
     }
 
 ```
+
+## CashRegister
+
+```
+    {
+      "$type": "POConfig_RetailCashRegister, Assembly-CSharp",
+      "TimingDisplayCategory": 6,
+      "acceptsQueueGeometry": true,
+      "queueEnabled": true,
+      "concurrency": 1,
+      "staffLimit": -1,
+      "workSortOrder": 100,
+      "requiresStaffType": 0
+    }
+```
