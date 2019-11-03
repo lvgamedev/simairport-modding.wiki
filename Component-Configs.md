@@ -209,6 +209,8 @@ Lets pax use this placeable as a way to board a plane.
 
 ## CashRegister
 
+Used for checking out items bought in a shop or cafe.
+
 ```
     {
       "$type": "POConfig_RetailCashRegister, Assembly-CSharp",
