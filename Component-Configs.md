@@ -223,3 +223,35 @@ Used for checking out items bought in a shop or cafe.
       "requiresStaffType": 0
     }
 ```
+
+## PA Speaker
+
+Emits PA calls, can be connected to an amp in-game.
+
+```
+    {
+      "$type": "POConfig_PASystemEmitter, Assembly-CSharp",
+      "affects": 0,
+      "intensity": 0.8,
+      "distance": 12,
+      "isExponential": true,
+      "minAngle": 360.0,
+      "maxAngle": 360.0,
+      "dualDirection": false
+    }
+
+```
+
+## PA Amplifier
+
+Handles PA Speakers, must be placed in electrical zone.
+
+```
+    {
+      "$type": "POConfig_PASystemAmplifier, Assembly-CSharp",
+      "maxSpeakers": 4,
+      "maxGates": 4
+    }
+
+
+```
