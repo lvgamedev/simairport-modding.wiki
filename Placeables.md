@@ -177,6 +177,8 @@ Worth of note on the marker configuration are three important properties:
 - tag, a short name for the marker which may enable further capabilities
 - blocksConstruction, whether or not this marker blocks construction, this also works if the marker is outside the bounding box of the placeable
 
+Each marker can define an orientation, note that the x value represents right/left and is right positive while the y value is up/down and is up positive. This means a marker "looking" south will be x, y = 0, -1.
+
 List of ReceiverTypes:
 ```
 Any = 0
