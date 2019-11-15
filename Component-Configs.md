@@ -174,6 +174,21 @@ Adds the ability to sell stuff (drinks or food mainly).
 
 Marks your placeable as viable for getting food, needs a VendingUtility to actually sell it.
 
+The property "foodType" is a list of strings, you can add to it by adding food names with quotes and separated by commas.
+```"foodType": ["Coke", "Pizza"]```.
+
+Food types available in vanilla:
+```
+Avocado on Toast
+Coffee
+Coke
+Crisps
+Donut
+Lemonade
+Pizza
+Sushi
+```
+
 ```
     {
       "$type": "POConfig_HungerUtility, Assembly-CSharp",
