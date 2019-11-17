@@ -8,4 +8,4 @@ If you have any improvement to this wiki, the modding library or need a specific
 
 A list of community made guides and helpful links documenting further than this wiki. If you made something along the lines and would like to see it here ping us on discord, steam or via mail!
 
-Gitbook with a lot of information made by Cal/RICHNCAL(Steam): https://cal3634.gitbook.io/simairport-modding/
+Gitbook with a lot of information made by Cal/RICHNCAL(Steam): https://plain-planes.gitbook.io/simairport-modding/
