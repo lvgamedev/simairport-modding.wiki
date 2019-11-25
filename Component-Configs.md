@@ -156,6 +156,23 @@ Marks your placeable as "drain" for trash, pax can dump stuff here.
     }
 ```
 
+## Electronics vending
+
+A special vending machine to sell electronics (you can sell anything, it'll lower pax boredom)
+
+```
+    {
+      "$type": "POConfig_ElectronicsVending, Assembly-CSharp",
+      "TimingDisplayCategory": 7,
+      "acceptsQueueGeometry": false,
+      "queueEnabled": true,
+      "concurrency": 1,
+      "staffLimit": -1,
+      "workSortOrder": 100,
+      "requiresStaffType": 0,
+    }
+```
+
 ## VendingUtility
 
 Adds the ability to sell stuff (drinks or food mainly).
