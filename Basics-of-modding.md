@@ -24,7 +24,9 @@ This means the local folder should be used for making mods.
 
 # Making your folder ready for Steam
 
-For the ones of you who'd like to use the SteamCMD for uploading workshop items and not rely on the Game, this section will provide the basic information you'll need.
+If you're not familiar with working on a command line or want to tag your mods yourself please use the in-game upload system.
+
+The in-game system will always create a vdf for you, if you'd like to automate your updating using the SteamCMD you can do so using the information below!
 
 Requirements:
 - SteamCMD
