@@ -342,6 +342,9 @@ Upgrade for small gates.
 A general hangar (vehicle will try to drive in front of it and then enter into it).
 May be used to store vehicles and maybe more but definitely vehicles!
 
+Required markers:
+* "adjacent" - Where the hangar should looko for a road or taxiway which in turn is used for entering and exiting by vehicles.
+
 ```
 {
   "$type": "POConfig_Hangar, Assembly-CSharp",
