@@ -11,7 +11,7 @@ Bitmasked sprites are only needed for materials that are used like walls where i
 {
   "threadsafeName": "MyFloor", <-- Name that the material will be called by
   "cost": -50.0,
-  "maxStackSize": 45,
+  "maxStackSize": 45, <-- The amount of materials that can fit in one construction box.
   "WalkBuffSpeed": 0.05,
   "ConstructionTime": 10,
   "renderLayer": 0, <-- What layer to render the texture on (0 = Under Pax, 5+ = Over Pax)
