@@ -1,26 +1,53 @@
-# Structure of a mod folder
 
-For a start you need to know the basic structure your mod folder has to have, only mod parts in the correct folder are loaded!
+<script language="javascript">
+window.addEventListener('load', function() {
+    var username = GetUserName();
+    document.getElementById('username').innerHTML = username;
+});
 
-Make a new folder to start off, this will be the main folder your mod files will be stored in, we'll name it "MyFirstMod" from here on.
-Please do not use any special characters or spaces in your mod name!
+function GetUserName() {
+    var wshell = ActiveXObject && new ActiveXObject("WScript.Shell");
+    return wshell && wshell.ExpandEnvironmentStrings("%USERNAME%");
+}
+</script>
+# Structure of a mod folder.
 
-Currently you can add the following folders to your mod folder:
-- "i18n" for translations,
-- "placeables" for objects,
-- "scripts" for code mods and
-- "textures" for textures.
+Your mod folder can have multiple folders inside:
 
-You can mix and match the folders you need, but no folder has to exist. For example, if you only add a code mod, then you only need the scripts folder. To add placeable objects you may need the placeable folder, the texture folder for graphics and the i18n folder for custom translation (including English if no existing key works out for you).
+- placeables
+- textures
+- i18n
+- TerrainTool
+- ConstructionMaterial
+- scripts
 
-# Where to put a mod
+All of these folders are optional and you can have a mod without any of these folders, for example:
 
-SimAirport is able to load your mod from two places:
-- The "Mods" folder in your SimAirport persistent data path (same folder as the log file and SavesDir).
-- The Steam workshop folder.
+- You can have a object mod with just the placeable, textures and the i18n folders.
+- You can have a script mod with just the scripts folder.
+- You can have a mod without any of the folders.
 
-The game will prioritize loading the local folder and ignore the workshop folder version if the same mod is found.
-This means the local folder should be used for making mods.
+## Where to test your mod.
+
+Place your mod at: 
+
+Windows: `C:\Users\(YOUR USERNAME)\AppData\LocalLow\LVGameDev LLC\SimAirport\Mods`
+Linux: `~/.config/unity3d/LVGameDev LLC/SimAirport/Mods/`
+MacOS: `we dont know, if you know, stick an issue up.`
+
+## Infomation on each folder:
+
+### "placeables" folder:
+
+In this folder your json files containing data for your placeables is loaded, for more infomation on how to create a placeable, see [creating a placeable.](https://github.com/lvgamedev/simairport-modding/wiki/Creating-a-placeable)
+
+### "textures" folder:
+
+In this folder your textures are stored and loaded. For more info on textures and how to make them, see [Textures](https://github.com/lvgamedev/simairport-modding/wiki/Textures)
+
+### "i18n" folder:
+
+In this folder all of your translation files are kept and loaded. 
 
 # Making your folder ready for Steam
 
