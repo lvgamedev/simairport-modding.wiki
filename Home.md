@@ -34,7 +34,7 @@ It runs on windows only, sadly.
 
 Sent in by [Cal3432](https://github.com/cal3432)
 
-**Downloads**: [https://github.com/cal3432/SAMT/releases](https://github.com/cal3432/SAMT/releases)
+Downloads: [https://github.com/cal3432/SAMT/releases](https://github.com/cal3432/SAMT/releases)
 
 #### SimAirport Custom Airline Guide:
 
