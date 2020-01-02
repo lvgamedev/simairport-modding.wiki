@@ -1,5 +1,5 @@
 
-![](http://www.simairport.com/images_opt/LogoV2_trimmed.png)
+![](https://gamepedia.cursecdn.com/simairport_gamepedia_en/b/bc/Wiki.png?version=fe2316de87b1089809b6f4c808fbf86e)
 
 ## SimAirport Modding Wiki
  
