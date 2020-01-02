@@ -1,5 +1,7 @@
 This is a list of all available component configs, there's a couple that may not work without us updating the code but most of the should work fine!
 
+A component config broken? Stick an [issue](https://github.com/lvgamedev/simairport-modding/issues) up!
+
 ## AgentFloorPortal (POConfig_AgentFloorPortal)
 
 A portal from one floor to another (i. e. stairs and escalators)
