@@ -9,19 +9,19 @@ Bitmasked sprites are only needed for materials that are used like walls where i
 
 ```
 {
-  "threadsafeName": "MyFloor",
+  "threadsafeName": "MyFloor", <-- Name that the material will be called by
   "cost": -50.0,
   "maxStackSize": 45,
   "WalkBuffSpeed": 0.05,
   "ConstructionTime": 10,
-  "renderLayer": 0,
+  "renderLayer": 0, <-- What layer to render the texture on (0 = Under Pax, 5+ = Over Pax)
   "isIndoors": true,
-  "isWalkable": true,
+  "isWalkable": true, <-- Do pax see this as a floor?
   "isUtilities": false,
   "canBeWarped": true,
-  "Sprite": "Carpet_01C",
+  "Sprite": "Carpet_01C", 
   "BitmaskedSprites": [],
-  "DisplayName": "White",
+  "DisplayName": "White", <-- Display name, usually shown on the construction box at the deliveries zone.
   "i18nKey": "Olaf.customFloor.name"
 }
 ```
@@ -57,20 +57,20 @@ The number is the index in the bitmasked array.
 ```
   "BitmaskedSprites": [
     "Wall001_0",
-    "Wall001_47",
-    "Wall001_24",
-    "Wall001_25",
-    "Wall001_23",
-    "Wall001_0",
-    "Wall001_2",
-    "Wall001_51",
-    "Wall001_48",
-    "Wall001_26",
     "Wall001_1",
-    "Wall001_27",
+    "Wall001_2",
     "Wall001_3",
-    "Wall001_52",
     "Wall001_4",
-    "Wall001_53"
+    "Wall001_5",
+    "Wall001_6",
+    "Wall001_7",
+    "Wall001_8",
+    "Wall001_9",
+    "Wall001_10",
+    "Wall001_11",
+    "Wall001_12",
+    "Wall001_13",
+    "Wall001_14",
+    "Wall001_15"
   ]
 ```
