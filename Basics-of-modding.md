@@ -30,7 +30,7 @@ MacOS: `<saveDirPath>/../Mods`
 
 ### "placeables" folder:
 
-In this folder your json files containing data for your placeables is loaded, for more infomation on how to create a placeable, see [creating a placeable.](https://github.com/lvgamedev/simairport-modding/wiki/Creating-a-placeable)
+In this folder your json files containing data for your placeables is loaded, for more infomation on how to create a placeable, see [creating a placeable.](https://github.com/lvgamedev/simairport-modding/wiki/Placeables)
 
 ### "textures" folder:
 
@@ -38,7 +38,15 @@ In this folder your textures are stored and loaded. For more info on textures an
 
 ### "i18n" folder:
 
-In this folder all of your translation files are kept and loaded. 
+In this folder all of your translation files are kept and loaded. For more infomation on translations see [Translations](https://github.com/lvgamedev/simairport-modding/wiki/Internationalization)
+
+### "TerrainTool"
+
+In this folder your json files containing data for your tools are stored and loaded. For more information on TerrainTools, see [Terrain Tools](https://github.com/lvgamedev/simairport-modding/wiki/TerrainTool)
+
+### "ConstructionMaterial"
+
+In this folder all of your json files containing data for your custom materials are stored are loaded. For more information on custom materials, see [Custom Materials](https://github.com/lvgamedev/simairport-modding/wiki/ConstructionMaterial)
 
 # Making your folder ready for Steam
 
@@ -51,12 +59,15 @@ Requirements:
 - Some text editor (Notepad++, VSCode, Sublime ... whatever you like; if you use vim don't ask me how to exit it though).
 - A mod (preferably your mod) you want to publish
 
-If you want to present your mod you can add a preview image. The preview image can be any size (preferably anything 16:9) and cannot exceed 1mb but can have any name you want. *I tried to figure out what formats are supported but wasn't able to find any docs for it on Steam (png and jpg seem to work fine though).
+If you want to present your mod you can add a preview image. The preview image can be any size (preferably anything 16:9) but cannot exceed 1mb, can have any name you want and can be a .png or a .jpg
 
 Add a new file to your mod folder, on the same level as all the other folders are.
 The file will be `<ModName>.vdf` (replace <ModName> with your mods name) and make sure it's not named `<ModName>.vdf.txt`, depending on the OS you use the extension may be missing!
 
 This file will define what your mod is to Steam, paste this example into the file and change the items in < >.
+
+**Warning, you cannot set tags using steamCMD. Any mod uploaded using steamCMD will have no tags at all**
+
 ```
 "workshopitem"
 {
