@@ -42,4 +42,12 @@ This small guide on steam shows you how to create custom airlines with custom ar
 
 Sent in by [ModAir1000](https://github.com/modair1000)
 
-Link to guide: https://steamcommunity.com/sharedfiles/filedetails/?id=1623774971
+Link to guide: [https://steamcommunity.com/sharedfiles/filedetails/?id=1623774971](https://steamcommunity.com/sharedfiles/filedetails/?id=1623774971)
+
+#### SimAirport Script Mod Template:
+
+A script mod template for visual studio 2019, install at `Documents\Visual Studio 2019\Templates\ProjectTemplates`
+
+Sent in by [Cal3432](https://github.com/cal3432)
+
+Link to download: [http://www.mediafire.com/file/s4vhc6le7m9awxj/SimAirport_Script_Mod.zip/file](http://www.mediafire.com/file/s4vhc6le7m9awxj/SimAirport_Script_Mod.zip/file)
