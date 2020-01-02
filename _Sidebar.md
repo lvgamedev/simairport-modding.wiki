@@ -5,7 +5,7 @@
  
  ### [Home Page](https://github.com/lvgamedev/simairport-modding/wiki)
 
-### [Basics of Modding]([https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding))
+### [Basics of Modding](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding)
 -  [Structure of a mod folder](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding#structure-of-a-mod-folder)
 -  [Where to place a mod](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding#where-to-put-a-mod)
 -  [Steam CMD and uploading your mod](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding#making-your-folder-ready-for-steam)
