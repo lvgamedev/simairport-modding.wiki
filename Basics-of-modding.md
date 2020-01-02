@@ -1,15 +1,4 @@
 
-<script language="javascript">
-window.addEventListener('load', function() {
-    var username = GetUserName();
-    document.getElementById('username').innerHTML = username;
-});
-
-function GetUserName() {
-    var wshell = ActiveXObject && new ActiveXObject("WScript.Shell");
-    return wshell && wshell.ExpandEnvironmentStrings("%USERNAME%");
-}
-</script>
 # Structure of a mod folder.
 
 Your mod folder can have multiple folders inside:
