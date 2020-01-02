@@ -21,8 +21,10 @@ All of these folders are optional and you can have a mod without any of these fo
 Place your mod at: 
 
 Windows: `C:\Users\(YOUR USERNAME)\AppData\LocalLow\LVGameDev LLC\SimAirport\Mods`
+
 Linux: `~/.config/unity3d/LVGameDev LLC/SimAirport/Mods/`
-MacOS: `we dont know, if you know, stick an issue up.`
+
+MacOS: `<saveDirPath>/../Mods`
 
 ## Infomation on each folder:
 
