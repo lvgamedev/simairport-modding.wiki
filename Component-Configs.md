@@ -6,7 +6,7 @@ A component config broken? Stick an [issue](https://github.com/lvgamedev/simairp
 
 A portal from one floor to another (i. e. stairs and escalators)
 
-```
+```json
 {
   "$type": "POConfig_AgentFloorPortal, Assembly-CSharp",
   "isBidirectional": false,
@@ -19,7 +19,7 @@ A portal from one floor to another (i. e. stairs and escalators)
 
 A normal aircraft gate with no stairs but a jetway.
 
-```
+```json
 {
   "$type": "POConfig_AircraftGate, Assembly-CSharp",
   "validatedLevel": 1
@@ -30,7 +30,7 @@ A normal aircraft gate with no stairs but a jetway.
 
 A small aircraft gate with stairs only.
 
-```
+```json
 {
   "$type": "POConfig_AircraftGateSmall, Assembly-CSharp",
   "validatedLevel": 0
@@ -41,7 +41,7 @@ A small aircraft gate with stairs only.
 
 Makes your placeable an arcade so pax can have fun!
 
-```
+```json
 {
   "$type": "POConfig_ArcadeGameUtility, Assembly-CSharp",
   "TimingDisplayCategory": 0,
@@ -58,7 +58,7 @@ Makes your placeable an arcade so pax can have fun!
 
 ATCTower.
 
-```
+```json
 {
   "$type": "POConfig_ATCTower, Assembly-CSharp"
 }
@@ -68,7 +68,7 @@ ATCTower.
 
 ATM to get money from.
 
-```
+```json
 {
   "$type": "POConfig_ATM, Assembly-CSharp",
   "TimingDisplayCategory": 8,
@@ -85,7 +85,7 @@ ATM to get money from.
 
 A baggage carousel, it'll auto detect which level is used based on the na.consumer.
 
-```
+```json
 {
   "$type": "POConfig_BaggageCarousel, Assembly-CSharp",
   "TimingDisplayCategory": 0,
@@ -102,7 +102,7 @@ A baggage carousel, it'll auto detect which level is used based on the na.consum
 
 The default baggage depot, only some things may be changed, it'll always use auto foundation on -1.
 
-```
+```json
 {
   "$type": "POConfig_BaggageDepot, Assembly-CSharp"
 }
@@ -112,7 +112,7 @@ The default baggage depot, only some things may be changed, it'll always use aut
 
 A baggage hub to sort baggage.
 
-```
+```json
 {
   "$type": "POConfig_BaggageHub, Assembly-CSharp"
 }
@@ -122,7 +122,7 @@ A baggage hub to sort baggage.
 
 An upgrade for the hub (may not be useful since there's no code for more upgrades atm).
 
-```
+```json
 {
   "$type": "POConfig_BaggageHubUpgrade, Assembly-CSharp"
 }
@@ -132,7 +132,7 @@ An upgrade for the hub (may not be useful since there's no code for more upgrade
 
 General bag scanner (this also automatically adds bins).
 
-```
+```json
 {
   "$type": "POConfig_BagScannerUtility, Assembly-CSharp",
   "isRemote": false,
@@ -150,7 +150,7 @@ General bag scanner (this also automatically adds bins).
 
 Body scanner.
 
-```
+```json
 {
   "$type": "POConfig_BodyScannerUtility, Assembly-CSharp",
   "TimingDisplayCategory": 2,
@@ -167,7 +167,7 @@ Body scanner.
 
 Adds some christmas tree lights to your placeable (rather specific so may not be useful).
 
-```
+```json
 {
   "$type": "POConfig_ChristmasTreeLights, Assembly-CSharp"
 }
@@ -177,7 +177,7 @@ Adds some christmas tree lights to your placeable (rather specific so may not be
 
 A floor portal, like an AgentFloorPortal but for conveyors.
 
-```
+```json
 {
   "$type": "POConfig_ConveyorPortal, Assembly-CSharp",
   "isBidirectional": false,
@@ -189,7 +189,7 @@ A floor portal, like an AgentFloorPortal but for conveyors.
 
 A place where a cook can cook (like an oven).
 
-```
+```json
 {
   "$type": "POConfig_CookingStation, Assembly-CSharp",
   "applianceType": 20
@@ -200,7 +200,7 @@ A place where a cook can cook (like an oven).
 
 An advertisement board, rather specific on how it renders the ad, may be hard to customize.
 
-```
+```json
 {
   "$type": "POConfig_DigitalAdBoard, Assembly-CSharp"
 }
@@ -210,7 +210,7 @@ An advertisement board, rather specific on how it renders the ad, may be hard to
 
 A door, can be anything you like and may be staff only.
 
-```
+```json
 {
   "$type": "POConfig_Door, Assembly-CSharp",
   "StaffOnly": false
@@ -221,7 +221,7 @@ A door, can be anything you like and may be staff only.
 
 Dumpster, takes garbage and is cleared when the truck comes around for pickup.
 
-```
+```json
 {
   "$type": "POConfig_Dumpster, Assembly-CSharp"
 }
@@ -237,7 +237,7 @@ Environment = 0
 Information = 1
 ```
 
-```
+```json
 {
   "$type": "POConfig_Emitter, Assembly-CSharp",
   "affects": 0,
@@ -254,7 +254,7 @@ Information = 1
 
 A special vending machine to sell electronics (you can sell anything, it'll lower pax boredom).
 
-```
+```json
 {
   "$type": "POConfig_ElectronicsVending, Assembly-CSharp",
   "TimingDisplayCategory": 7,
@@ -275,7 +275,7 @@ N/A - this needs some internal fixing first.
 
 The default fuel depot, used for receiving outside fuel.
 
-```
+```json
 {
   "$type": "POConfig_FuelDepot, Assembly-CSharp"
 }
@@ -285,7 +285,7 @@ The default fuel depot, used for receiving outside fuel.
 
 Refuel station for a fuel truck.
 
-```
+```json
 {
   "$type": "POConfig_FuelingStation, Assembly-CSharp"
 }
@@ -295,7 +295,7 @@ Refuel station for a fuel truck.
 
 Refuel port, also usually a gate upgrade.
 
-```
+```json
 {
   "$type": "POConfig_FuelPort, Assembly-CSharp"
 }
@@ -305,7 +305,7 @@ Refuel port, also usually a gate upgrade.
 
 Any fuel tank, capacity is in ml!
 
-```
+```json
 {
   "$type": "POConfig_FuelTank, Assembly-CSharp",
   "m_Capacity": 90000000
@@ -316,7 +316,7 @@ Any fuel tank, capacity is in ml!
 
 Lets pax use this placeable as a way to board a plane.
 
-```
+```json
 {
   "$type": "POConfig_GateAgentDesk, Assembly-CSharp",
   "TimingDisplayCategory": 5,
@@ -333,7 +333,7 @@ Lets pax use this placeable as a way to board a plane.
 
 Upgrade for small gates.
 
-```
+```json
 {
   "$type": "POConfig_GateStairs, Assembly-CSharp"
 }
@@ -347,7 +347,7 @@ May be used to store vehicles and maybe more but definitely vehicles!
 Required markers:
 * "adjacent" - Where the hangar should looko for a road or taxiway which in turn is used for entering and exiting by vehicles.
 
-```
+```json
 {
   "$type": "POConfig_Hangar, Assembly-CSharp",
   "slots": 5
@@ -373,7 +373,7 @@ Pizza
 Sushi
 ```
 
-```
+```json
 {
   "$type": "POConfig_HungerUtility, Assembly-CSharp",
   "foodType": [],
@@ -391,7 +391,7 @@ Sushi
 
 The default ID Check stand.
 
-```
+```json
 {
   "$type": "POConfig_IDCheckStand, Assembly-CSharp",
   "TimingDisplayCategory": 2,
@@ -408,7 +408,7 @@ The default ID Check stand.
 
 Marks this object as viable for information gathering, does not actually give information need - see Effect emitter above.
 
-```
+```json
 {
   "$type": "POConfig_InformationUtility, Assembly-CSharp",
   "isUsedDirectly": false,
@@ -427,7 +427,7 @@ Marks this object as viable for information gathering, does not actually give in
 
 The LRT Platform, may be hard to customize since it's build up from two sprites.
 
-```
+```json
 {
   "$type": "POConfig_LightRailPlatform, Assembly-CSharp"
 }
@@ -437,7 +437,7 @@ The LRT Platform, may be hard to customize since it's build up from two sprites.
 
 Anything that may need maintenance, may only work with other components in combination.
 
-```
+```json
 {
   "$type": "POConfig_Maintainable, Assembly-CSharp",
   "pip": 0.01
@@ -448,7 +448,7 @@ Anything that may need maintenance, may only work with other components in combi
 
 A chair to sit on, but one that also qualifies for meetings.
 
-```
+```json
 {
   "$type": "POConfig_MeetingChair, Assembly-CSharp"
 }
@@ -458,7 +458,7 @@ A chair to sit on, but one that also qualifies for meetings.
 
 The one and only, this one may be hard to customize!
 
-```
+```json
 {
   "$type": "POConfig_MovingWalkway, Assembly-CSharp"
 }
@@ -479,7 +479,7 @@ Fuel    = 1
 All     = 2
 ```
 
-```
+```json
 {
   "$type": "POConfig_UtilityNetwork, Assembly-CSharp",
   "type": 0
@@ -490,7 +490,7 @@ All     = 2
 
 A small shop selling news (pretty much electronics vending but with a worker).
 
-```
+```json
 {
   "$type": "POConfig_NewsVending, Assembly-CSharp",
   "TimingDisplayCategory": 0,
@@ -507,7 +507,7 @@ A small shop selling news (pretty much electronics vending but with a worker).
 
 Handles PA Speakers, must be placed in electrical zone.
 
-```
+```json
 {
   "$type": "POConfig_PASystemAmplifier, Assembly-CSharp",
   "maxSpeakers": 4,
@@ -519,7 +519,7 @@ Handles PA Speakers, must be placed in electrical zone.
 
 Emits PA calls, can be connected to an amp in-game.
 
-```
+```json
 {
   "$type": "POConfig_PASystemEmitter, Assembly-CSharp",
   "affects": 0,
@@ -536,7 +536,7 @@ Emits PA calls, can be connected to an amp in-game.
 
 The master of boredom removal!
 
-```
+```json
 {
   "$type": "POConfig_PhoneChargingUtility, Assembly-CSharp",
   "TimingDisplayCategory": 10,
@@ -553,7 +553,7 @@ The master of boredom removal!
 
 A small light source.
 
-```
+```json
 {
   "$type": "POConfig_PoleLight, Assembly-CSharp"
 }
@@ -563,7 +563,7 @@ A small light source.
 
 A sink, for a kitchen eh?
 
-```
+```json
 {
   "$type": "POConfig_PotSink, Assembly-CSharp"
 }
@@ -573,7 +573,7 @@ A sink, for a kitchen eh?
 
 A preparation cart, for a kitchen eh!
 
-```
+```json
 {
   "$type": "POConfig_PrepCart, Assembly-CSharp",
   "prepType": 1
@@ -584,7 +584,7 @@ A preparation cart, for a kitchen eh!
 
 Base component for any store product display!
 
-```
+```json
 {
   "$type": "POConfig_ProductDisplay, Assembly-CSharp",
   "TimingDisplayCategory": 10,
@@ -601,7 +601,7 @@ Base component for any store product display!
 
 The special security zone keeper used.
 
-```
+```json
 {
   "$type": "POConfig_ReceptionDesk, Assembly-CSharp",
   "TimingDisplayCategory": 2,
@@ -618,7 +618,7 @@ The special security zone keeper used.
 
 A default remote gate that is small.
 
-```
+```json
 {
   "$type": "POConfig_RemoteAircraftGate, Assembly-CSharp",
   "validatedLevel": 0
@@ -629,7 +629,7 @@ A default remote gate that is small.
 
 The default bus pickup for remote buses.
 
-```
+```json
 {
   "$type": "POConfig_RemoteBusPickup, Assembly-CSharp"
 }
@@ -639,7 +639,7 @@ The default bus pickup for remote buses.
 
 Marks the object as available for resting / sitting (e.g. a bench).
 
-```
+```json
 {
   "$type": "POConfig_RestUtility, Assembly-CSharp",
   "moveableChair": false,
@@ -657,7 +657,7 @@ Marks the object as available for resting / sitting (e.g. a bench).
 
 Used for checking out items bought in a shop or cafe.
 
-```
+```json
 {
   "$type": "POConfig_RetailCashRegister, Assembly-CSharp",
   "TimingDisplayCategory": 6,
@@ -680,7 +680,7 @@ N/A - needs some internal fixes first!
 Can be used to "mask" some spots of your sprite so that agents are rendered under it partially and above it on other parts.
 This will use the first sprite it can find for a given rotation!
 
-```
+```json
 {
   "$type": "POConfig_RetailOverlayDisplay, Assembly-CSharp"
 }
@@ -690,7 +690,7 @@ This will use the first sprite it can find for a given rotation!
 
 A road ramp for vehicles.
 
-```
+```json
 {
   "$type": "POConfig_RoadRamp, Assembly-CSharp",
   "GoesUp": false,
@@ -705,7 +705,7 @@ Sets your placeable as a runway upgrade that can be placed either exactly on the
 
 Note: If your placeable should be possible to build more than once per runway but only a limited amount you can also use the maxAllowed property of your placeable.
 
-```
+```json
 {
   "$type": "POConfig_RunwayUpgrade, Assembly-CSharp",
   "maxDistance": 15,
@@ -718,7 +718,7 @@ Note: If your placeable should be possible to build more than once per runway bu
 
 Used for the security exit and does what the name suggests.
 
-```
+```json
 {
   "$type": "POConfig_SecureAreaDivider, Assembly-CSharp"
 }
@@ -730,7 +730,7 @@ Remote monitoring station, can be connected to remote bag scanners.
 
 Any more than 5 remote scanners will slow down all of them!
 
-```
+```json
 {
   "$type": "POConfig_SecurityRemoteMonitoring, Assembly-CSharp",
   "TimingDisplayCategory": 0,
@@ -747,7 +747,7 @@ Any more than 5 remote scanners will slow down all of them!
 
 A normal bathroom sink (this will also spawn the little water splash when used).
 
-```
+```json
 {
   "$type": "POConfig_SinkUtility, Assembly-CSharp",
   "TimingDisplayCategory": 3,
@@ -764,7 +764,7 @@ A normal bathroom sink (this will also spawn the little water splash when used).
 
 The normal storage shelf used in deliveries and storage.
 
-```
+```json
 {
   "$type": "POConfig_StorageShelf, Assembly-CSharp"
 }
@@ -774,7 +774,7 @@ The normal storage shelf used in deliveries and storage.
 
 This is an advanced version of the ticketing utility, it requires to have a UtilityNetwork component on the placeable!
 
-```
+```json
 {
   "$type": "POConfig_TicketingDesk, Assembly-CSharp",
   "TimingDisplayCategory": 1,
@@ -791,7 +791,7 @@ This is an advanced version of the ticketing utility, it requires to have a Util
 
 Your object can give tickets to passengers, helpful for going to security.
 
-```
+```json
 {
   "$type": "POConfig_TicketingUtility, Assembly-CSharp",
   "TimingDisplayCategory": 1,
@@ -806,9 +806,9 @@ Your object can give tickets to passengers, helpful for going to security.
 
 ## ToiletUtility (POConfig_ToiletUtility)
 
-You know, for that time, after pax visited the mexican restaurant.
+You know, for that time, after pax visited the mexican restaurant and pooped their entire guts out?. 
 
-```
+```json
 {
   "$type": "POConfig_ToiletUtility, Assembly-CSharp",
   "isUrinal": false,
@@ -826,7 +826,7 @@ You know, for that time, after pax visited the mexican restaurant.
 
 Toolbox locker, containing toolboxes which are used by workman to fix stuff.
 
-```
+```json
 {
   "$type": "POConfig_ToolboxLocker, Assembly-CSharp",
   "quantity": 0
@@ -837,7 +837,7 @@ Toolbox locker, containing toolboxes which are used by workman to fix stuff.
 
 Marks your placeable to store trash, needed for garbage bins or dumpsters.
 
-```
+```json
 {
   "$type": "POConfig_TrashContainer, Assembly-CSharp"
 }
@@ -847,7 +847,7 @@ Marks your placeable to store trash, needed for garbage bins or dumpsters.
 
 Marks your placeable as "drain" for trash, pax can dump stuff here.
 
-```
+```json
 {
   "$type": "POConfig_TrashUtility, Assembly-CSharp",
   "TimingDisplayCategory": 9,
@@ -864,7 +864,7 @@ Marks your placeable as "drain" for trash, pax can dump stuff here.
 
 Adds the ability to sell stuff (drinks or food mainly).
 
-```
+```json
 {
   "$type": "POConfig_VendingMachine, Assembly-CSharp",
   "RevenuePerUsage": 5.0,
@@ -877,7 +877,7 @@ Adds the ability to sell stuff (drinks or food mainly).
 
 Additional info for a store that is a placeable and has workers.
 
-```
+```json
 {
   "$type": "POConfig_VendorObject, Assembly-CSharp",
   "WorkerName": "Bartender"
