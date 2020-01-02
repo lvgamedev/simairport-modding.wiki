@@ -48,6 +48,10 @@ In this folder your json files containing data for your tools are stored and loa
 
 In this folder all of your json files containing data for your custom materials are stored are loaded. For more information on custom materials, see [Custom Materials](https://github.com/lvgamedev/simairport-modding/wiki/ConstructionMaterial)
 
+### "scripts" folder
+
+In this folder all of your **compiled** .net framework files will be stored and read. For more information on script modding, see [Scripts](https://github.com/lvgamedev/simairport-modding/wiki/Scripts)
+
 # Making your folder ready for Steam
 
 If you're not familiar with working on a command line or want to tag your mods yourself please use the in-game upload system.
