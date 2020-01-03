@@ -5,11 +5,48 @@ We won't get too deep into the how to program a script mod but to get started yo
 - Unity (check your log file for the current version, it's one of the first lines).
 - The SimAirport.Modding library (we currently have no binary, either download or clone this repository).
 
-To get started up you'll need to create a Class library in .Net Framework, once loaded up add a reference to the SimAirport.Modding library and to the UnityEngine library (usually found under `<unity install dir>\Editor\Data\Managed`).
+To get started up you'll need to create a Class library in .Net Framework, once loaded up add a reference to the SimAirport.Modding library and to the UnityEngine library (usually found under `<unity install dir>\Editor\Data\Managed`),
+
+If you don't or can't compile the SimAirport.Modding library, download the latest binaries here:
+
+Default Branch - 
 
 Your first class must derive from the BaseMod class we provide, only this class will be used as entry points for your mod.
 Set the necessary properties like mod name and author name.
 
+Example of your derived BaseMod class:
+```cs
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using SimAirport.Modding.Base;
+using SimAirport.Modding.Settings;
+
+namespace SimAirport_Script_Mod_Example
+{
+    public class Mod : BaseMod
+    {
+        public override string Name => "Example Mod"; // Script Name
+
+        public override string InternalName => "you!.ExampleMod"; // Script Internal Name
+
+        public override string Description => "An example script mod."; // Description
+
+        public override string Author => "you!"; // Author
+
+        public override SettingManager SettingManager { get; set; } // Leave this, game will sort this out.
+
+        public override void OnTick()
+        {
+           // What the game does every tick. 1 tick = ten millionth of a second
+           // Usually, place your if key down stuff in here.
+           // You can pause this with Thread.Sleep();
+        } 
+    }
+}
+```
 For the InternalName property it is recommended to use something along the lines of <`authorName>.<modName>`, it is used to identify the mod, conflicting names may lead to issues!
 
 # Settings
