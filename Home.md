@@ -11,17 +11,10 @@ Want to start modding, check the [basics of modding](https://github.com/lvgamede
 
 If you want to start script modding after you have learned object mods and other types of mods, check out the [scripting](https://github.com/lvgamedev/simairport-modding/wiki/Scripts) page.
 
-We are looking for an example mod that has:
+If you want to see a fully working mod and use it as a template. Download the example mod:
 
-* ✔️ Terrain Tools
-  
-* ✔️ Materials
-  
-* ✔️ Placeables
-  
-* ✔️ High Quality Textures
+[<img src="https://img.shields.io/badge/%20-Download%20-blue" style="height: 132px"/>](http://www.mediafire.com/file/yarabtd5gzbbamb/EXAMPLE_MOD.zip/file)
 
-If you are kind enough to make a example mod with all four types, it would be much appreciated, [put an issue up with the mod as an attachment](https://github.com/lvgamedev/simairport-modding/issues) to the issue if you would like to give an example mod.
 
 ## Additional Help
 
@@ -40,7 +33,7 @@ Downloads: [https://github.com/cal3432/SAMT/releases](https://github.com/cal3432
 
 This small guide on steam shows you how to create custom airlines with custom artwork.
 
-Sent in by [ModAir1000](https://github.com/modair1000)
+Sent in by [modair1000](https://github.com/modair1000)
 
 Link to guide: [https://steamcommunity.com/sharedfiles/filedetails/?id=1623774971](https://steamcommunity.com/sharedfiles/filedetails/?id=1623774971)
 
