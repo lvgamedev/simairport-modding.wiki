@@ -4,6 +4,8 @@ We won't get too deep into the how to program a script mod but to get started yo
 - Some IDE like Visual Studio, a normal text editor does the job too but it's way harder.
 - Unity (check your log file for the current version, it's one of the first lines).
 - The SimAirport.Modding library (we currently have no binary, either download or clone this repository).
+- ~~The guts and will to do so.~~
+- Experience with c# class libraries and .net framework.
 
 To get started up you'll need to create a Class library in .Net Framework, once loaded up add a reference to the SimAirport.Modding library and to the UnityEngine library (usually found under `<unity install dir>\Editor\Data\Managed`),
 
@@ -47,7 +49,12 @@ namespace SimAirport_Script_Mod_Example
     }
 }
 ```
+
+There are more methods that you can find out about.
+
 For the InternalName property it is recommended to use something along the lines of <`authorName>.<modName>`, it is used to identify the mod, conflicting names may lead to issues!
+
+If you want a direct link to the game, and not the limited api. Refrence AssemblyCSharp.dll from the `Steam\steamapps\common\SimAirport\SimAirport_Data\Managed` folder. Warning, this is unstable and makes your script non-compatible with default if you are on the edge version of the game and if you are on the default version... vice versa.
 
 # Settings
 
@@ -69,9 +76,5 @@ If you think there's a proxy missing or a proxy needs an additional method for y
 - Game: General information about the current played game.
 - GameTime: Information about the current time.
 - Graphics: Access to the internal SpriteManager for internal and custom Sprites.
-- Map: Information about the map. *
-- I18n: Access to the I18n system for translation. *
-
-*Will be in the next edge deploy
-
-## Upcoming / Planned proxies
+- Map: Information about the map.
+- I18n: Access to the I18n system for translation.
