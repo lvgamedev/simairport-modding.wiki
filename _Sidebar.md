@@ -3,7 +3,10 @@
 
 ## SimAirport Modding Wiki
  
+ 
  ### [Home Page](https://github.com/lvgamedev/simairport-modding/wiki)
+
+ ### [Additional Help](https://github.com/lvgamedev/simairport-modding/wiki/Additional-Help)
 
 ### [Basics of Modding](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding)
 -  [Structure of a mod folder](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding#structure-of-a-mod-folder)
