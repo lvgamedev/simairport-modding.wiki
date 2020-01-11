@@ -56,7 +56,7 @@ In this folder all of your **compiled** .net framework files will be stored and 
 
 _**If you're not familiar with working on a command line or want to tag your mods yourself please use the in-game upload system.**_
 
-_**The in-game system will always create a vdf for you, if you'd like to automate your updating using the SteamCMD you can do so using the information below!**_
+_**The in-game system will always create a vdf for you, create tags and set visibility. If you'd like to automate your updating using the SteamCMD you can do so using the information below!**_
 
 Requirements:
 - SteamCMD
