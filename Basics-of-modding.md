@@ -54,19 +54,19 @@ In this folder all of your **compiled** .net framework files will be stored and 
 
 # Making your folder ready for Steam
 
-_**If you're not familiar with working on a command line or want to tag your mods yourself please use the in-game upload system.**_
+_**If you're not familiar with working on a command line or want to tag your mods yourself, please use the in-game upload system in the main menu.**_
 
-_**The in-game system will always create a vdf for you, create tags and set visibility. If you'd like to automate your updating using the SteamCMD you can do so using the information below!**_
+_**The in-game system will let you create tags and set visibility. It will always make a vdf file for you. If you'd like to automate your updating using the SteamCMD you can do so using the information below!**_
 
 Requirements:
 - SteamCMD
 - Some text editor (Notepad++, VSCode, Sublime ... whatever you like; if you use vim don't ask me how to exit it though).
 - A mod (preferably your mod) you want to publish
 
-If you want to present your mod you can add a preview image. The preview image can be any size (preferably anything 16:9) but cannot exceed 1mb, can have any name you want and can be a .png or a .jpg
+If you want to present your mod, you can add a preview image. The preview image can be any size, (preferably anything 16:9) but it cannot exceed 1mb. It can have any name you want and can be a .png or a .jpg
 
 Add a new file to your mod folder, on the same level as all the other folders are.
-The file will be `<ModName>.vdf` (replace <ModName> with your mods name) and make sure it's not named `<ModName>.vdf.txt`, depending on the OS you use the extension may be missing!
+The file will be `<ModName>.vdf` (replace <ModName> with your mods name) and make sure it's not named `<ModName>.vdf.txt`. (Depending on the OS you use the extension may be missing or they are hidden by default!)
 
 This file will define what your mod is to Steam, paste this example into the file and change the items in < >.
 
@@ -86,8 +86,10 @@ This file will define what your mod is to Steam, paste this example into the fil
 }
 ```
 
-Leave the publishedfieldid 0, it'll be set by Steam on the first upload!
+**Leave the publishedfieldid 0, it'll be set by Steam on the first upload!**
+Visibility: 0 = Hidden, 1 = Visible for friends, 2 = Public.
 
-To upload your mod to Steam open the SteamCMD and login with your Steam account using `login <username>` and enter your password. Now you can upload your mod using the command `workshop_build_item <path to .vdf file>`, wait for it to finish uploading and afterwards quit SteamCMD (or do something else with it).
+To upload your mod to Steam open the SteamCMD and login with your Steam account using `login <username> <password>`. You may need to input your two-factor authentication code if you have enabled it. 
+Now you can upload your mod using the command `workshop_build_item <path to .vdf file>` (Path to .vdf file cannot contain any spaces.), wait for it to finish uploading and afterwards quit SteamCMD (or do something else with it).
 
-You can now change the properties of your item on the workshop page and once set to visible people can subscribe to it.
+You can now change the properties of your item on the workshop page and once (if not already) set to visible people can subscribe to it.
