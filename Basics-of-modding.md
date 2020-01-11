@@ -86,7 +86,7 @@ This file will define what your mod is to Steam, paste this example into the fil
 }
 ```
 
-**Leave the publishedfieldid 0, it'll be set by Steam on the first upload!**
+**Leave the publishedfieldid to 0, it'll be set by Steam on the first upload!**
 Visibility: 0 = Hidden, 1 = Visible for friends, 2 = Public.
 
 To upload your mod to Steam open the SteamCMD and login with your Steam account using `login <username> <password>`. You may need to input your two-factor authentication code if you have enabled it. 
