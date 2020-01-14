@@ -12,7 +12,7 @@ For a list of component configs including examples see the [Component Configs li
 
 # Structure of a placeable
 
-There's a lot of configurable stuff in a placeable, we'll provide some information on the complicated ones (something like "CreatePrice" should be rather self explanatory).
+There's a lot of configurable stuff in a placeable. We'll provide some information on the complicated ones (something like "CreatePrice" should be rather self explanatory).
 
 Make sure that your placeable has a unique "path" value, this can be pretty much anything but is important for the game for loading, saving and finding the correct placeable, if another mod has a placeable with the same path it'll fail to load and may cause more issues downstream!
 
@@ -120,7 +120,7 @@ OnRoads = 31
 
 ## BlockedBy
 
-Same as properties but instead of a requirement this will mean your placeable cannot be placed on the chosen value.
+Same as properties, but instead of a requirement, this will mean your placeable cannot be placed on the chosen value.
 
 This uses the same list as the properties list does.
 
@@ -146,7 +146,7 @@ ApronBus = 12
 
 ## Facing configuration
 
-Since SimAirport is 2D and not 1D you may want to configure different facings for your object, to do so you'll have to change the facing configuration of your placeable.
+Since SimAirport is 2D and not 1D, you may want to configure different facings for your object. To do so you'll have to change the facing configuration of your placeable.
 
 There's two important parts to your facing configuration:
 - The rotation type telling the game how many rotations your object has.
@@ -177,7 +177,7 @@ Worth of note on the marker configuration are three important properties:
 - tag, a short name for the marker which may enable further capabilities
 - blocksConstruction, whether or not this marker blocks construction, this also works if the marker is outside the bounding box of the placeable
 
-Each marker can define an orientation, note that the x value represents right/left and is right positive while the y value is up/down and is up positive. This means a marker "looking" south will be x, y = 0, -1.
+Each marker can define an orientation, note that the x value represents left/right (right is positive) while the y value is up/down (up is positive). This means a marker "looking" south will be x, y = 0, -1.
 
 List of ReceiverTypes:
 ```
