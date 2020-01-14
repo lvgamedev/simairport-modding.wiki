@@ -12,7 +12,7 @@ For a list of component configs including examples see the [Component Configs li
 
 # Structure of a placeable
 
-There's a lot of configurable stuff in a placeable. We'll provide some information on the complicated ones (something like "CreatePrice" should be rather self explanatory).
+There's a lot of configurable stuff in a placeable. We'll provide some information on the complicated ones (something like "CreatePrice" should be rather self-explanatory).
 
 Make sure that your placeable has a unique "path" value, this can be pretty much anything but is important for the game for loading, saving and finding the correct placeable, if another mod has a placeable with the same path it'll fail to load and may cause more issues downstream!
 
