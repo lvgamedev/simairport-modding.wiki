@@ -584,6 +584,10 @@ A preparation cart, for a kitchen eh!
 
 Base component for any store product display!
 
+### Requirements
+
+This component requires a POConfig_RetailObject on the same placeable, the POConfig_RetailObject must be higher in the list of components than the POConfig_ProductDisplay!
+
 ```json
 {
   "$type": "POConfig_ProductDisplay, Assembly-CSharp",
