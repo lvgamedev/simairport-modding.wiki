@@ -9,7 +9,15 @@ Placeables have two important parts, the placeable itself and component configs.
 For an example placeable (and to copy the basic structure) see the [Expensive Bench example](https://github.com/lvgamedev/simairport-modding/wiki/Expensive-Bench).
 
 For a list of component configs including examples see the [Component Configs list](https://github.com/lvgamedev/simairport-modding/wiki/Component-Configs).
-# Placeable Sounds
+
+
+# Structure of a placeable
+
+There's a lot of configurable stuff in a placeable. We'll provide some information on the complicated ones (something like "CreatePrice" should be rather self-explanatory).
+
+Make sure that your placeable has a unique "path" value, this can be pretty much anything but is important for the game for loading, saving and finding the correct placeable, if another mod has a placeable with the same path it'll fail to load and may cause more issues downstream!
+
+## Placeable Sounds
 
 The placeable sounds are a number, any number 11 or higher or -1 or lower will play no sound at all:
 
@@ -25,12 +33,7 @@ The placeable sounds are a number, any number 11 or higher or -1 or lower will p
         OBJ_CounterTopItem_Place = 8
         OBJ_Place_RunWay = 9
         OBJ_Place_WindSock = 10
-
-# Structure of a placeable
-
-There's a lot of configurable stuff in a placeable. We'll provide some information on the complicated ones (something like "CreatePrice" should be rather self-explanatory).
-
-Make sure that your placeable has a unique "path" value, this can be pretty much anything but is important for the game for loading, saving and finding the correct placeable, if another mod has a placeable with the same path it'll fail to load and may cause more issues downstream!
+```
 
 ## DisplayCategories
 
