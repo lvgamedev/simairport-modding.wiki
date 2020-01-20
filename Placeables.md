@@ -9,6 +9,22 @@ Placeables have two important parts, the placeable itself and component configs.
 For an example placeable (and to copy the basic structure) see the [Expensive Bench example](https://github.com/lvgamedev/simairport-modding/wiki/Expensive-Bench).
 
 For a list of component configs including examples see the [Component Configs list](https://github.com/lvgamedev/simairport-modding/wiki/Component-Configs).
+# Placeable Sounds
+
+The placeable sounds are a number, any number 11 or higher or -1 or lower will play no sound at all:
+
+```
+        OBJ_Place_Generic = 0
+        OBJ_Place_Generic_Large = 1
+        OBJ_Place_Ceramic = 2
+        OBJ_Furniture_Place = 3
+        OBJ_AirplaneGate_Place = 4
+        OBJ_Place_ATM = 5
+        OBJ_Place_MetalDetector = 6
+        OBJ_Place_GarbageBin = 7
+        OBJ_CounterTopItem_Place = 8
+        OBJ_Place_RunWay = 9
+        OBJ_Place_WindSock = 10
 
 # Structure of a placeable
 
