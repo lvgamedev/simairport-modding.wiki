@@ -19,7 +19,7 @@ Make sure that your placeable has a unique "path" value, this can be pretty much
 
 ## Placeable Sounds
 
-The placeable sounds are a number, any number 11 or higher or -1 or lower will play no sound at all:
+The sound that is played when the placeable is placed. (Any number higher than 10 or lower than 0 will play no sound at all:)
 
 ```
         OBJ_Place_Generic = 0
