@@ -6,7 +6,7 @@ Making placeables is rather easy, you'll only need a text editor, the system pro
 
 Placeables have two important parts, the placeable itself and component configs. Every placeable has to have the main placeable structure to function and can have none or a bunch of component config depending on what the object needs to do in game.
 
-For an example placeable (and to copy the basic structure) see the [Expensive Bench example](https://github.com/lvgamedev/simairport-modding/wiki/Expensive-Bench).
+To start, create a ".json" file in the placeables folder. You can either create a new file in a text editor and save it as a ".json" file or create a text file and change the file extension to ".json". Then you can copy the [Expensive Bench example](https://github.com/lvgamedev/simairport-modding/wiki/Expensive-Bench) and paste it in the .json file you created and edit the file with the information listed below.
 
 For a list of component configs including examples see the [Component Configs list](https://github.com/lvgamedev/simairport-modding/wiki/Component-Configs).
 
