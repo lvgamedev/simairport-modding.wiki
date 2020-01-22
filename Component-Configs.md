@@ -200,9 +200,15 @@ A place where a cook can cook (like an oven).
 
 An advertisement board, rather specific on how it renders the ad, may be hard to customize.
 
+Given are the position and scale for the default ad board, all numbers in normal world space (1 == 1 cell == 64 pixel).
+
 ```json
 {
-  "$type": "POConfig_DigitalAdBoard, Assembly-CSharp"
+  "$type": "POConfig_DigitalAdBoard, Assembly-CSharp",
+  "positionX": 0.103,
+  "positionY": 0.409,
+  "scaleX": 0.787613,
+  "scaleY": 0.6207502
 }
 ```
 
