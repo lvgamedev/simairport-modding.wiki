@@ -132,6 +132,107 @@ An upgrade for the hub (may not be useful since there's no code for more upgrade
 
 General bag scanner (this also automatically adds bins).
 
+Bag scanners need some markers:
+* paxExit - The position pax pick up their stuff.
+* (tag) - This can be named anything, it's the "paxEntry" position, i.e. where pax drop their stuff on the belt.
+* waypoint1 .. waypoint4 - These 4 define where the bins run along. Note: waypoint2 and 3 are not used but may be re-added later, set them to 0, 0 if you don't intend to use them.
+
+Default remote bag scanner markers for the front facing:
+```
+[
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 1.54586756,
+      "y": 4.99066162
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 1.0
+    },
+    "tag": "paxExit",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 2,
+    "position": {
+      "x": 1.43766046,
+      "y": 1.28759766
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": -1.0
+    },
+    "tag": "(tag)",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 0.6034968,
+      "y": 1.21221924
+    },
+    "orientation": {
+      "x": 1.0,
+      "y": 0.0
+    },
+    "tag": "waypoint1",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 0.6188382,
+      "y": 3.93890381
+    },
+    "orientation": {
+      "x": 1.0,
+      "y": 0.0
+    },
+    "tag": "waypoint2",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 0.561536252,
+      "y": 5.128479
+    },
+    "orientation": {
+      "x": 1.0,
+      "y": 0.0
+    },
+    "tag": "waypoint3",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 0.590372741,
+      "y": 6.383789
+    },
+    "orientation": {
+      "x": 1.0,
+      "y": 0.0
+    },
+    "tag": "waypoint4",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  }
+]
+```
+
 ```json
 {
   "$type": "POConfig_BagScannerUtility, Assembly-CSharp",
