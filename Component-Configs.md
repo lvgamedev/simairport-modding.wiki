@@ -249,7 +249,88 @@ Default remote bag scanner markers for the front facing:
 
 ## BodyScannerUtility (POConfig_BodyScannerUtility)
 
-Body scanner.
+Body scanner, also functions as a MetalDetector if "Metal" is in it's name.
+
+Default markers:
+```
+[
+  {
+    "receiverType": 1,
+    "position": {
+      "x": 0.0,
+      "y": -0.3
+    },
+    "orientation": {
+      "x": 1.0,
+      "y": 0.0
+    },
+    "tag": "(tag)",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 2,
+    "position": {
+      "x": 0.56,
+      "y": 1.16
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": -1.0
+    },
+    "tag": "(tag)",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 1.0,
+      "y": -0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": -1.0
+    },
+    "tag": "exit",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": -1.0
+    },
+    "tag": "entry",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 2,
+    "position": {
+      "x": 1.44,
+      "y": 1.16
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": -1.0
+    },
+    "tag": "entry",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  }
+]
+```
 
 ```json
 {
