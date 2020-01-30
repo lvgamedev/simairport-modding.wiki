@@ -6,6 +6,72 @@ A component config broken? Stick an [issue](https://github.com/lvgamedev/simairp
 
 A portal from one floor to another (i. e. stairs and escalators)
 
+Default markers:
+```
+[
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 0.8235779,
+      "y": -0.187988281
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "tag": "pt1",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 1.01937866,
+      "y": 2.93
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "tag": "pt2",
+    "blocksConstruction": false,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 1.05114746,
+      "y": 0.33
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "tag": "pt3",
+    "blocksConstruction": false,
+    "rotateEnabled": false,
+    "RelativeLevel": 0
+  },
+  {
+    "receiverType": 3,
+    "position": {
+      "x": 0.784729,
+      "y": 3.19647217
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "tag": "pt4",
+    "blocksConstruction": true,
+    "rotateEnabled": false,
+    "RelativeLevel": 1
+  }
+]
+```
+
 ```json
 {
   "$type": "POConfig_AgentFloorPortal, Assembly-CSharp",
