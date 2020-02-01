@@ -9,7 +9,7 @@ We won't get too deep into the how to program a script mod but to get started yo
 
 To get started up you'll need to create a Class library in .Net Framework, once loaded up add a reference to the SimAirport.Modding library and to the UnityEngine library (usually found under `<unity install dir>\Editor\Data\Managed`),
 
-If you don't or can't compile the SimAirport.Modding library, download the latest binaries here:
+If you don't or can't compile the SimAirport.Modding library, just reference `SimAirport.Modding.Base` at `steamapps\common\SimAirport\SimAirport_Data\Managed` for the current edge/default version. 
 
 Default Branch - 
 
