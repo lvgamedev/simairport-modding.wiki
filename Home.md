@@ -1,8 +1,10 @@
 <img src="https://a.thumbs.redditmedia.com/Q4FeUdwJNJmydWLeXwMZhJKe6Qj75wq2OtPQTU8ZHN4.png" align="right" style="height: 64px"/>
 
 # SimAirport Modding Wiki
+Hello and welcome to the SimAirport Modding Wiki!
+We hope you find all the documented infomation here useful and easy to use :)
 
-If you have an improvement to the wiki, [ping either @**Joscha999**#8860 or @**Cal**#3432 on the discord hub.](https://discord.gg/tj2sfp4)
+If you have an improvement or if something isn't quite right about the wiki, [ping either @**Joscha999**#8860 or @**Cal**#3432 on the discord hub.](https://discord.gg/tj2sfp4)
 
 Want to start modding, check the [basics of modding](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding) page.
 
