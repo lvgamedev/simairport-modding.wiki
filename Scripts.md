@@ -3,7 +3,7 @@
 We won't get too deep into the how to program a script mod but to get started you need a couple of things:
 - Some IDE like Visual Studio, a normal text editor does the job too but it's way harder.
 - Unity (check your log file for the current version, it's one of the first lines).
-- The SimAirport.Modding library (we currently have no binary, either download or clone this repository).
+- The SimAirport.Modding library (we currently have no binary, either download or clone this repository or reference it in the SimAirport_Data\Managed folder.).
 - ~~The guts and will to do so.~~
 - Experience with c# class libraries and .net framework.
 
