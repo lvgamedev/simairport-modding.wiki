@@ -1,7 +1,7 @@
 
 # Structure of a mod folder.
 
-Your mod folder can have multiple folders inside:
+A SimAirport mod can contain many different types of content. Each type of content is housed in it's own folder within your mod. These folders are:
 
 - placeables
 - textures
@@ -10,11 +10,11 @@ Your mod folder can have multiple folders inside:
 - ConstructionMaterial
 - scripts
 
-All of these folders are optional and you can have a mod without any of these folders, for example:
+Each type of content is optional and you can have a mod without any content, however it wouldn't do very much. For example:
 
-- You can have a object mod with just the placeable, textures and the i18n folders.
-- You can have a script mod with just the scripts folder.
-- You can have a mod without any of the folders.
+- You can have a mod which provides new objects with just the placeable, textures and the i18n folders.
+- You can have a mod which provides additional scripting with just the scripts folder.
+- You can have a mod without any of the folders!
 
 ## Where to test your mod.
 
@@ -28,35 +28,36 @@ MacOS: `<saveDirPath>/../Mods`
 
 ## Infomation on each folder:
 
-### "placeables" folder:
+### **&quot;placeables&quot; folder:**
 
-In this folder your json files containing data for your placeables is loaded, for more infomation on how to create a placeable, see [creating a placeable.](https://github.com/lvgamedev/simairport-modding/wiki/Placeables)
+Placeables are another name for objects you can build in the game, such as vending machines and benches. Each object in your mod requires it&#39;s own json file, which contains information about what the object does and how it interacts with other objects. For more info on how to create a placeable, see [creating a placeable.](https://github.com/lvgamedev/simairport-modding/wiki/Placeables)
 
-### "textures" folder:
+Keep in mind that if your mod contains placeables, it also requires an i18n folder and textures folder.
 
-In this folder your textures are stored and loaded. For more info on textures and how to make them, see [Textures](https://github.com/lvgamedev/simairport-modding/wiki/Textures)
+### **&quot;textures&quot; folder:**
 
-### "i18n" folder:
+Textures are graphics used in your mod. For example, the visual appearance of a placeable or ConstructionMaterial. This folder houses the image files of such appearances for use by the game. For more info on textures and how to make them, see [Textures](https://github.com/lvgamedev/simairport-modding/wiki/Textures)
 
-In this folder all of your translation files are kept and loaded. For more infomation on translations see [Translations](https://github.com/lvgamedev/simairport-modding/wiki/Internationalization)
+### **&quot;i18n&quot; folder:**
 
-### "TerrainTool"
+This folder contains a file for each language you would like your mod to support. In this file, you define the name and description of placeables, construction materials and anything else the user of your mod will see. For example, English only mods would only contain 1 file. For more infomation on i18n files and how to name them, see [Translations](https://github.com/lvgamedev/simairport-modding/wiki/Internationalization)
 
-In this folder your json files containing data for your tools are stored and loaded. For more information on TerrainTools, see [Terrain Tools](https://github.com/lvgamedev/simairport-modding/wiki/TerrainTool)
+### **&quot;TerrainTool&quot;**
 
-### "ConstructionMaterial"
+This folder is similar to the placeables folder but for terrain tools, which are objects that don&#39;t fall under the &quot;placeables&quot; category, such as walls, floors and taxiways. For more information on TerrainTools, see [Terrain Tools](https://github.com/lvgamedev/simairport-modding/wiki/TerrainTool)
 
-In this folder all of your json files containing data for your custom materials are stored are loaded. For more information on custom materials, see [Custom Materials](https://github.com/lvgamedev/simairport-modding/wiki/ConstructionMaterial)
+### **&quot;ConstructionMaterial&quot;**
 
-### "scripts" folder
+This folder is similar to the placeables folder but for construction materials, which are objects like brick and cement used to construct other objects, like placeables. Placeables without construction materials linked are simply delivered whole and then installed, whereas placeables with construction materials linked are constructed by workman using the construction materials. For more information on custom materials, see [Custom Materials](https://github.com/lvgamedev/simairport-modding/wiki/ConstructionMaterial)
 
-In this folder all of your **compiled** .net framework files will be stored and read. For more information on script modding, see [Scripts](https://github.com/lvgamedev/simairport-modding/wiki/Scripts)
+### **&quot;scripts&quot; folder**
 
+Scripts are a more complex content type because they require coding to create. They can modify the game&#39;s behaviour and add additional behaviour too. In this folder all of your  **compiled**  .net framework files will be stored and read. For more information on script modding, see [Scripts](https://github.com/lvgamedev/simairport-modding/wiki/Scripts)
 # Making your folder ready for Steam
 
 _**If you're not familiar with working on a command line or want to tag your mods yourself, please use the in-game upload system in the main menu.**_
 
-_**The in-game system will let you create tags and set visibility. It will always make a vdf file for you. If you'd like to automate your updating using the SteamCMD you can do so using the information below!**_
+_**The in-game system will let you create tags and set visibility. It will always make a vdf file for you. If you'd like to automate your updating using the SteamCMD check the [Automatic Uploading](Automatic Uploading) page.**_
 
 Requirements:
 - SteamCMD
