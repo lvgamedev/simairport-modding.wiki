@@ -1,9 +1,6 @@
 <img src="https://a.thumbs.redditmedia.com/Q4FeUdwJNJmydWLeXwMZhJKe6Qj75wq2OtPQTU8ZHN4.png" align="right" style="height: 64px"/>
 
 # SimAirport Modding Wiki
-Welcome to the new wiki! The wiki has been completely refurbished and easier to browse.
-
-Currently there are <span class="Counter Counter--gray">11</span> pages on the wiki.
 
 If you have an improvement to the wiki, [ping either @**Joscha999**#8860 or @**Cal**#3432 on the discord hub.](https://discord.gg/tj2sfp4)
 
