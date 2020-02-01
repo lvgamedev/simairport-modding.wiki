@@ -1,5 +1,3 @@
-With the new modding system you will be able to make several different categories of mods, each working by itself or together in one pack.
-
 For a basic understanding of how SimAirport will load your mod and for a basic structure your mod should be in see the [Basics of modding](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding) page.
 
 Currently supported are 6 "mod categories":
