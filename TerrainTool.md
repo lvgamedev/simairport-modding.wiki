@@ -26,7 +26,9 @@ The Levelx[u] properties are used to determine on which level your tool can be u
   "PreReqTTLs": [],
   "ConstructionMaterials": [
     {
-      "name": "Wall" - You can use a custom material here or a material in game.
+      "name": "Wall", - You can use a custom material here or a material in game.
+      "name": "Yellow Goop" - You can also use more than one material too,
+       for example: Yellow Goop is a custom material.
     }
   ],
   "_i18nNameKey": "Olaf.customFloor.name",
