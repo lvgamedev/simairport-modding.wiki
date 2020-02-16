@@ -26,7 +26,7 @@ Mod Details define dependent mods, mod info, authors, description, minimum SimAi
       "cal3432"
     ],
    "Description":"Infinite Expansion",
-   "MinRequiredVersion":"2020-10-02T00:00:00", // February update release date
+   "MinRequiredVersion":"2020-02-10T00:00:00", // February update release date (YEAR:MONTH:DAY)
    "Dependencies":[],
    "Build":1522,
    "Version":"2.1",
