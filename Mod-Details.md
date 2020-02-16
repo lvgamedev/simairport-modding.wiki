@@ -42,4 +42,5 @@ Build - number - build number (any number)
 Version - string - Version in any format (1.0.0 or 1.0 etc)
 SteamId - number - id of your mod
 
-Place moddetails.json in the same folder as your preview image
+Place moddetails.json in your main mod folder.
+eg: `your mod/moddetails.json` not `your mod/placeables/moddetails.json` etc.
