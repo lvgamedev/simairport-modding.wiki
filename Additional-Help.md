@@ -1,14 +1,5 @@
 If you know something that will help other modders or just in general will help, [put an issue up,](https://github.com/lvgamedev/simairport-modding/issues) and we will add it here.
 
-#### SimAirport Modding Tool (SAMT):
-
-SAMT is a small modding tool that quickly sets your folders and files up ready to configure.
-It runs on windows only, sadly.
-
-Sent in by [Cal3432](https://github.com/cal3432)
-
-Downloads: [https://github.com/cal3432/SAMT/releases](https://github.com/cal3432/SAMT/releases)
-
 #### SimAirport Custom Airline Guide:
 
 This small guide on steam shows you how to create custom airlines with custom artwork.
