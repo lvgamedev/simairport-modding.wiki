@@ -544,6 +544,38 @@ A special vending machine to sell electronics (you can sell anything, it'll lowe
 ## FoodDisplay (POConfig_FoodDisplay)
 (tested and works)
 
+{
+        "$type": "POConfig_FoodDisplay, Assembly-CSharp",
+        "displayType": 2,
+        "frontSprites": [
+          "Buffet_Empty_Front",
+          "Buffet_NearlyEmpty_Front",
+          "Buffet_Half_Front",
+          "Buffet_Full_Front"
+        ],
+        "leftSprites": [
+          "Buffet_Empty_Left",
+          "Buffet_NearlyEmpty_Left",
+          "Buffet_Half_Left",
+          "Buffet_Full_Left"
+        ],
+        "backSprites": [
+          "Buffet_Empty_Back",
+          "Buffet_NearlyEmpty_Back",
+          "Buffet_Half_Back",
+          "Buffet_Full_Back"
+        ],
+        "TimingDisplayCategory": 6,
+        "acceptsQueueGeometry": false,
+        "queueEnabled": false,
+        "concurrency": 3,
+        "staffLimit": -1,
+        "workSortOrder": 100,
+        "requiresStaffType": 0,
+        "name": "Buffet",
+        "hideFlags": 0
+      }
+
 If you want the config  , please ask Joscha or modair , because it is a big config)
 (you find the Config in modair's  Buffet mod (cold and hot Food display config)
 
