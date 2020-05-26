@@ -127,6 +127,7 @@ Makes your placeable an arcade so pax can have fun!
   "requiresStaffType": 0
 }
 ```
+for arcade games you also need this Config: POConfig_VendingMachine
 
 ## ATCTower (POConfig_ATCTower)
 (tested and works)
@@ -550,6 +551,7 @@ A special vending machine to sell electronics (you can sell anything, it'll lowe
   "requiresStaffType": 0
 }
 ```
+you also need this Config:  POConfig_VendingMachine
 
 ## FoodDisplay (POConfig_FoodDisplay)
 (tested and works)
@@ -715,6 +717,7 @@ Sushi
   "requiresStaffType": 0
 }
 ```
+you also need this config : POConfig_VendingMachine
 
 ## IDCheckStand (POConfig_IDCheckStand)
 (tested and works)
@@ -838,6 +841,7 @@ A small shop selling news (pretty much electronics vending but with a worker).
   "requiresStaffType": 0
 }
 ```
+you also need here this config: POConfig_VendingMachine
 
 ## PASystemAmplifier (POConfig_PASystemAmplifier)
 (tested and works)
