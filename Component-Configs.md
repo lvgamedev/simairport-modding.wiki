@@ -577,6 +577,8 @@ A special vending machine to sell electronics (you can sell anything, it'll lowe
         "hideFlags": 0
       }
 ```
+displayType 1  = Cold Food Display   , 2 = Hot Food Display 
+
 You need for this Config 4 textures (with 4 different fillings: full , half , nearly empty , empty)
 
 
