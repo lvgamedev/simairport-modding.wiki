@@ -155,6 +155,7 @@ ATM to get money from.
 
 ## BaggageCarousel (POConfig_BaggageCarousel)
 (not tested so far)
+
 A baggage carousel, it'll auto detect which level is used based on the na.consumer.
 
 ```json
@@ -434,6 +435,7 @@ Adds some christmas tree lights to your placeable (rather specific so may not be
 ```
 
 ## ConveyorPortal (POConfig_ConveyorPortal)
+(not tested so far)
 
 A floor portal, like an AgentFloorPortal but for conveyors.
 
@@ -543,6 +545,7 @@ A special vending machine to sell electronics (you can sell anything, it'll lowe
 (tested and works)
 
 If you want the config  , please ask Joscha or modair , because it is a big config)
+(you find the Config in modair's  Buffet mod (cold and hot Food display config)
 
 
 ## FuelDepot (POConfig_FuelDepot)
@@ -718,6 +721,7 @@ The LRT Platform, may be hard to customize since it's build up from two sprites.
 ```
 
 ## Maintainable (POConfig_Maintainable)
+(works)
 
 Anything that may need maintenance, may only work with other components in combination.
 
@@ -925,6 +929,7 @@ A default remote gate that is small.
 ```
 
 ## RemoteBusPickup (POConfig_RemoteBusPickup)
+(tested and works)
 
 The default bus pickup for remote buses.
 
