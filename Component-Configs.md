@@ -545,7 +545,7 @@ A special vending machine to sell electronics (you can sell anything, it'll lowe
 (tested and works)
 
 ```json
-{
+      {
         "$type": "POConfig_FoodDisplay, Assembly-CSharp",
         "displayType": 2,
         "frontSprites": [
