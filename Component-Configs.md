@@ -542,7 +542,446 @@ A special vending machine to sell electronics (you can sell anything, it'll lowe
 ## FoodDisplay (POConfig_FoodDisplay)
 (tested and works)
 
-N/A - this needs some internal fixing first.
+{
+    "ComponentConfigData": [
+      {
+        "$type": "POConfig_FoodDisplay, Assembly-CSharp",
+        "displayType": 2,
+        "frontSprites": [
+          "Food_Warmer_Empty_Front",
+          "Food_Warmer_NearlyEmpty_Front",
+          "Food_Warmer_Half_Front",
+          "Food_Warmer_Full_Front"
+        ],
+        "leftSprites": [
+          "Food_Warmer_Empty_Left",
+          "Food_Warmer_NearlyEmpty_Left",
+          "Food_Warmer_Half_Left",
+          "Food_Warmer_Full_Left"
+        ],
+        "backSprites": [
+          "Food_Warmer_Empty_Back",
+          "Food_Warmer_NearlyEmpty_Back",
+          "Food_Warmer_Half_Back",
+          "Food_Warmer_Full_Back"
+        ],
+        "TimingDisplayCategory": 6,
+        "acceptsQueueGeometry": false,
+        "queueEnabled": false,
+        "concurrency": 3,
+        "staffLimit": -1,
+        "workSortOrder": 100,
+        "requiresStaffType": 0,
+        "name": "FoodDisplay",
+        "hideFlags": 0
+      }
+    ],
+    "DisplayCategories": [
+      120
+    ],
+    "RequiredLevels": [],
+    "requiredAdministrators": [],
+    "Hidden": false,
+    "InvariantModel": false,
+    "CreatePrice": -1000.0,
+    "HourlyPrice": 0.0,
+    "HourlyPriceCategory": 2,
+    "isDestroyable": true,
+    "bWriteToMapCache": true,
+    "MaxAllowed": -1,
+    "requiresSecureArea": false,
+    "requiresSectorRebuild": false,
+    "PlacementSound": 0,
+    "snapToGridSize": 1,
+    "constructionType": 1,
+    "RequiredConstructionMaterials": [],
+    "constructionDuration": 120.0,
+    "Properties": [
+      1
+    ],
+    "BlockedBy": [
+      2
+    ],
+    "width": 1,
+    "height": 1,
+    "StaffRequired": 0,
+    "isPseudoWall": false,
+    "Maintainable_MTBF": -1,
+    "_i18nNameKey": "Entities.Objects.FoodWarmer.name",
+    "_i18nDescKey": "Entities.Objects.FoodWarmer.description",
+    "path": "PlaceableConfigs/Food Warmer",
+    "RequiredPrefab": null,
+    "RequiresGameObject": false,
+    "rotateType": 1,
+    "frontFacing": {
+      "enabled": true,
+      "markers": [
+        {
+          "receiverType": 1,
+          "position": {
+            "x": 0.5,
+            "y": 0.3,
+            "normalized": {
+              "x": 0.8574929,
+              "y": 0.5144958,
+              "magnitude": 1.0,
+              "sqrMagnitude": 1.0
+            },
+            "magnitude": 0.5830952,
+            "sqrMagnitude": 0.34
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        },
+        {
+          "receiverType": 2,
+          "position": {
+            "x": 0.5,
+            "y": 0.0,
+            "normalized": {
+              "x": 1.0,
+              "y": 0.0,
+              "magnitude": 1.0,
+              "sqrMagnitude": 1.0
+            },
+            "magnitude": 0.5,
+            "sqrMagnitude": 0.25
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        },
+        {
+          "receiverType": 2,
+          "position": {
+            "x": 0.5,
+            "y": 0.0,
+            "normalized": {
+              "x": 1.0,
+              "y": 0.0,
+              "magnitude": 1.0,
+              "sqrMagnitude": 1.0
+            },
+            "magnitude": 0.5,
+            "sqrMagnitude": 0.25
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        },
+        {
+          "receiverType": 2,
+          "position": {
+            "x": 0.5,
+            "y": 0.0,
+            "normalized": {
+              "x": 1.0,
+              "y": 0.0,
+              "magnitude": 1.0,
+              "sqrMagnitude": 1.0
+            },
+            "magnitude": 0.5,
+            "sqrMagnitude": 0.25
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        }
+      ],
+      "sprites": [
+        {
+          "sprite": "Food_Warmer_Empty_Front",
+          "sortingOrder": -0.1,
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "localRotation": 0.0,
+          "relativeLevel": 0
+        }
+      ]
+    },
+    "backFacing": {
+      "enabled": true,
+      "markers": [
+        {
+          "receiverType": 1,
+          "position": {
+            "x": 0.5,
+            "y": 0.0,
+            "normalized": {
+              "x": 1.0,
+              "y": 0.0,
+              "magnitude": 1.0,
+              "sqrMagnitude": 1.0
+            },
+            "magnitude": 0.5,
+            "sqrMagnitude": 0.25
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        },
+        {
+          "receiverType": 2,
+          "position": {
+            "x": 0.5,
+            "y": 0.4,
+            "normalized": {
+              "x": 0.780868769,
+              "y": 0.624695063,
+              "magnitude": 1.0,
+              "sqrMagnitude": 0.99999994
+            },
+            "magnitude": 0.640312433,
+            "sqrMagnitude": 0.41
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        },
+        {
+          "receiverType": 2,
+          "position": {
+            "x": 0.5,
+            "y": 0.4,
+            "normalized": {
+              "x": 0.780868769,
+              "y": 0.624695063,
+              "magnitude": 1.0,
+              "sqrMagnitude": 0.99999994
+            },
+            "magnitude": 0.640312433,
+            "sqrMagnitude": 0.41
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        },
+        {
+          "receiverType": 2,
+          "position": {
+            "x": 0.5,
+            "y": 0.4,
+            "normalized": {
+              "x": 0.780868769,
+              "y": 0.624695063,
+              "magnitude": 1.0,
+              "sqrMagnitude": 0.99999994
+            },
+            "magnitude": 0.640312433,
+            "sqrMagnitude": 0.41
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        }
+      ],
+      "sprites": [
+        {
+          "sprite": "Food_Warmer_Empty_Back",
+          "sortingOrder": 0.0,
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "localRotation": 0.0,
+          "relativeLevel": 0
+        }
+      ]
+    },
+    "leftFacing": {
+      "enabled": true,
+      "markers": [
+        {
+          "receiverType": 1,
+          "position": {
+            "x": 0.6,
+            "y": 0.0,
+            "normalized": {
+              "x": 1.0,
+              "y": 0.0,
+              "magnitude": 1.0,
+              "sqrMagnitude": 1.0
+            },
+            "magnitude": 0.6,
+            "sqrMagnitude": 0.36
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        },
+        {
+          "receiverType": 2,
+          "position": {
+            "x": 0.0,
+            "y": 0.2,
+            "normalized": {
+              "x": 0.0,
+              "y": 1.0,
+              "magnitude": 1.0,
+              "sqrMagnitude": 1.0
+            },
+            "magnitude": 0.2,
+            "sqrMagnitude": 0.0400000028
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        },
+        {
+          "receiverType": 2,
+          "position": {
+            "x": 0.0,
+            "y": 0.2,
+            "normalized": {
+              "x": 0.0,
+              "y": 1.0,
+              "magnitude": 1.0,
+              "sqrMagnitude": 1.0
+            },
+            "magnitude": 0.2,
+            "sqrMagnitude": 0.0400000028
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        },
+        {
+          "receiverType": 2,
+          "position": {
+            "x": 0.0,
+            "y": 0.2,
+            "normalized": {
+              "x": 0.0,
+              "y": 1.0,
+              "magnitude": 1.0,
+              "sqrMagnitude": 1.0
+            },
+            "magnitude": 0.2,
+            "sqrMagnitude": 0.0400000028
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "tag": "",
+          "blocksConstruction": true,
+          "rotateEnabled": false,
+          "RelativeLevel": 0
+        }
+      ],
+      "sprites": [
+        {
+          "sprite": "Food_Warmer_Empty_Left",
+          "sortingOrder": -0.06,
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "magnitude": 0.0,
+            "sqrMagnitude": 0.0
+          },
+          "localRotation": 0.0,
+          "relativeLevel": 0
+        }
+      ]
+    },
+    "rightFacing": {
+      "enabled": true,
+      "markers": [],
+      "sprites": []
+    },
+    "AssetPath": "PlaceableConfigs/Food Warmer",
+    "ZeroAllocName": "Food Warmer",
+    "name": "Food Warmer",
+    "hideFlags": 0
+  }
+  
+
 
 ## FuelDepot (POConfig_FuelDepot)
 (not tested so far)
