@@ -542,7 +542,7 @@ A special vending machine to sell electronics (you can sell anything, it'll lowe
 ## FoodDisplay (POConfig_FoodDisplay)
 (tested and works)
 
-
+If you want the config  , please ask Joscha or modair , because it is a big config)
 
 
 ## FuelDepot (POConfig_FuelDepot)
