@@ -577,9 +577,8 @@ A special vending machine to sell electronics (you can sell anything, it'll lowe
         "hideFlags": 0
       }
 ```
+You need for this Config 4 textures (with 4 different fillings: full , half , nearly empty , empty)
 
-If you want the config  , please ask Joscha or modair , because it is a big config)
-(you find the Config in modair's  Buffet mod (cold and hot Food display config)
 
 
 ## FuelDepot (POConfig_FuelDepot)
