@@ -93,6 +93,10 @@ A normal aircraft gate with no stairs but a jetway.
   "validatedLevel": 1
 }
 ```
+You need for AircraftGates a lot of markers:
+center , taxi1 , taxi2 , connector , pax_spawn , door , text , inside , offgate1 , stairsMin , stairsMax , 
+BaggageSpot , fuelSpot 
+
 
 ## AircraftGateSmall (POConfig_AircraftGateSmall)
 (tested and works)
