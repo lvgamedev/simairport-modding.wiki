@@ -2,7 +2,8 @@ This is a list of all available component configs, there's a couple that may not
 
 A component config broken? Stick an [issue](https://github.com/lvgamedev/simairport-modding/issues) up!
 
-## AgentFloorPortal (POConfig_AgentFloorPortal)  (not tested so far)
+## AgentFloorPortal (POConfig_AgentFloorPortal)  
+(not tested so far)
 
 A portal from one floor to another (i. e. stairs and escalators)
 
@@ -82,6 +83,7 @@ Default markers:
 ```
 
 ## AircraftGate (POConfig_AircraftGate)
+(tested and works)
 
 A normal aircraft gate with no stairs but a jetway.
 
@@ -93,6 +95,7 @@ A normal aircraft gate with no stairs but a jetway.
 ```
 
 ## AircraftGateSmall (POConfig_AircraftGateSmall)
+(tested and works)
 
 A small aircraft gate with stairs only.
 
@@ -104,6 +107,7 @@ A small aircraft gate with stairs only.
 ```
 
 ## ArcadeGameUtility (POConfig_ArcadeGameUtility)
+(tested and works, only is not accepted alone in the arcade zone)
 
 Makes your placeable an arcade so pax can have fun!
 
@@ -121,6 +125,7 @@ Makes your placeable an arcade so pax can have fun!
 ```
 
 ## ATCTower (POConfig_ATCTower)
+(tested and works)
 
 ATCTower.
 
@@ -131,6 +136,7 @@ ATCTower.
 ```
 
 ## ATM (POConfig_ATM)
+(tested and works)
 
 ATM to get money from.
 
@@ -148,7 +154,7 @@ ATM to get money from.
 ```
 
 ## BaggageCarousel (POConfig_BaggageCarousel)
-
+(not tested so far)
 A baggage carousel, it'll auto detect which level is used based on the na.consumer.
 
 ```json
@@ -165,6 +171,7 @@ A baggage carousel, it'll auto detect which level is used based on the na.consum
 ```
 
 ## BaggageDepot (POConfig_BaggageDepot)
+(tested and works)
 
 The default baggage depot, only some things may be changed, it'll always use auto foundation on -1.
 
@@ -175,6 +182,7 @@ The default baggage depot, only some things may be changed, it'll always use aut
 ```
 
 ## BaggageHub (POConfig_BaggageHub)
+(tested and works)
 
 A baggage hub to sort baggage.
 
@@ -185,6 +193,7 @@ A baggage hub to sort baggage.
 ```
 
 ## BaggageHubUpgrade (POConfig_BaggageHubUpgrade)
+(tested and works)
 
 An upgrade for the hub (may not be useful since there's no code for more upgrades atm).
 
@@ -195,6 +204,7 @@ An upgrade for the hub (may not be useful since there's no code for more upgrade
 ```
 
 ## BagScannerUtility (POConfig_BagScannerUtility)
+(tested and works)
 
 General bag scanner (this also automatically adds bins).
 
@@ -314,6 +324,7 @@ Default remote bag scanner markers for the front facing:
 ```
 
 ## BodyScannerUtility (POConfig_BodyScannerUtility)
+(not tested so far)
 
 Body scanner, also functions as a MetalDetector if "Metal" is in it's name.
 
@@ -412,6 +423,7 @@ Default markers:
 ```
 
 ## ChristmasTreeLights (POConfig_ChristmasTreeLights)
+(not tested so far)
 
 Adds some christmas tree lights to your placeable (rather specific so may not be useful).
 
@@ -434,6 +446,7 @@ A floor portal, like an AgentFloorPortal but for conveyors.
 ```
 
 ## CookingStation (POConfig_CookingStation)
+(not tested so far)
 
 A place where a cook can cook (like an oven).
 
@@ -445,6 +458,7 @@ A place where a cook can cook (like an oven).
 ```
 
 ## DigitalAdBoard (POConfig_DigitalAdBoard)
+(tested and works , but still has some bugs(see isssue))
 
 An advertisement board, rather specific on how it renders the ad, may be hard to customize.
 
@@ -461,6 +475,7 @@ Given are the position and scale for the default ad board, all numbers in normal
 ```
 
 ## Door (POConfig_Door)
+(tested and works)
 
 A door, can be anything you like and may be staff only.
 
@@ -472,6 +487,7 @@ A door, can be anything you like and may be staff only.
 ```
 
 ## Dumpster (POConfig_Dumpster)
+(not tested so far)
 
 Dumpster, takes garbage and is cleared when the truck comes around for pickup.
 
@@ -482,6 +498,7 @@ Dumpster, takes garbage and is cleared when the truck comes around for pickup.
 ```
 
 ## EffectEmitter (POConfig_Emitter)
+(tested and works)
 
 Emits a need (like boredom or information) to the by-standing pax.
 
@@ -505,6 +522,7 @@ Information = 1
 ```
 
 ## ElectronicsVending (POConfig_ElectronicsVending)
+(tested and works)
 
 A special vending machine to sell electronics (you can sell anything, it'll lower pax boredom).
 
@@ -522,10 +540,12 @@ A special vending machine to sell electronics (you can sell anything, it'll lowe
 ```
 
 ## FoodDisplay (POConfig_FoodDisplay)
+(tested and works)
 
 N/A - this needs some internal fixing first.
 
 ## FuelDepot (POConfig_FuelDepot)
+(not tested so far)
 
 The default fuel depot, used for receiving outside fuel.
 
@@ -536,6 +556,7 @@ The default fuel depot, used for receiving outside fuel.
 ```
 
 ## FuelingStation (POConfig_FuelingStation)
+(not tested so far)
 
 Refuel station for a fuel truck.
 
@@ -546,6 +567,7 @@ Refuel station for a fuel truck.
 ```
 
 ## FuelPort (POConfig_FuelPort)
+(not tested so far)
 
 Refuel port, also usually a gate upgrade.
 
@@ -556,6 +578,7 @@ Refuel port, also usually a gate upgrade.
 ```
 
 ## FuelTank (POConfig_FuelTank)
+(tested and works)
 
 Any fuel tank, capacity is in ml!
 
@@ -567,6 +590,7 @@ Any fuel tank, capacity is in ml!
 ```
 
 ## GateAgentDesk (POConfig_GateAgentDesk)
+(tested and works)
 
 Lets pax use this placeable as a way to board a plane.
 
@@ -584,7 +608,7 @@ Lets pax use this placeable as a way to board a plane.
 ```
 
 ## GateStairs (POConfig_GateStairs)
-
+(not tested so far)
 Upgrade for small gates.
 
 ```json
@@ -594,6 +618,7 @@ Upgrade for small gates.
 ```
 
 ## Hangar (POConfig_Hangar)
+(tested and works)
 
 A general hangar (vehicle will try to drive in front of it and then enter into it).
 May be used to store vehicles and maybe more but definitely vehicles!
@@ -609,6 +634,7 @@ Required markers:
 ```
 
 ## HungerUtility (POConfig_HungerUtility)
+(tested and works)
 
 Marks your placeable as viable for getting food, needs a VendingUtility to actually sell it.
 
@@ -642,6 +668,7 @@ Sushi
 ```
 
 ## IDCheckStand (POConfig_IDCheckStand)
+(tested and works)
 
 The default ID Check stand.
 
@@ -659,6 +686,7 @@ The default ID Check stand.
 ```
 
 ## InformationUtility (POConfig_InformationUtility)
+(tested and works)
 
 Marks this object as viable for information gathering, does not actually give information need - see Effect emitter above.
 
@@ -678,6 +706,7 @@ Marks this object as viable for information gathering, does not actually give in
 ```
 
 ## LightRailPlatform (POConfig_LightRailPlatform)
+(not tested so far)
 
 The LRT Platform, may be hard to customize since it's build up from two sprites.
 
@@ -699,7 +728,7 @@ Anything that may need maintenance, may only work with other components in combi
 ```
 
 ## MeetingChair (POConfig_MeetingChair)
-
+(tested and works)
 A chair to sit on, but one that also qualifies for meetings.
 
 ```json
@@ -709,6 +738,7 @@ A chair to sit on, but one that also qualifies for meetings.
 ```
 
 ## MovingWalkway (POConfig_MovingWalkway)
+(not tested so far)
 
 The one and only, this one may be hard to customize!
 
@@ -719,6 +749,7 @@ The one and only, this one may be hard to customize!
 ```
 
 ## NetworkAttachable (POConfig_UtilityNetwork)
+(tested and works)
 
 The utility network component is used to add ports to your placeable like fuel and baggage.
 
@@ -741,6 +772,7 @@ All     = 2
 ```
 
 ## NewsVending (POConfig_NewsVending)
+(tested and works)
 
 A small shop selling news (pretty much electronics vending but with a worker).
 
@@ -758,6 +790,7 @@ A small shop selling news (pretty much electronics vending but with a worker).
 ```
 
 ## PASystemAmplifier (POConfig_PASystemAmplifier)
+(tested and works)
 
 Handles PA Speakers, must be placed in electrical zone.
 
@@ -770,6 +803,7 @@ Handles PA Speakers, must be placed in electrical zone.
 ```
 
 ## PASystemEmitter (POConfig_PASystemEmitter)
+(tested and works)
 
 Emits PA calls, can be connected to an amp in-game.
 
@@ -787,6 +821,7 @@ Emits PA calls, can be connected to an amp in-game.
 ```
 
 ## PhoneChargingUtility (POConfig_PhoneChargingUtility)
+(tested and works)
 
 The master of boredom removal!
 
@@ -804,6 +839,7 @@ The master of boredom removal!
 ```
 
 ## PoleLight (POConfig_PoleLight)
+(tested , has still a bug (see isssue))
 
 A small light source.
 
@@ -814,6 +850,7 @@ A small light source.
 ```
 
 ## PotSink (POConfig_PotSink)
+(not tested so far)
 
 A sink, for a kitchen eh?
 
@@ -824,6 +861,7 @@ A sink, for a kitchen eh?
 ```
 
 ## PrepCart (POConfig_PrepCart)
+(not tested so far)
 
 A preparation cart, for a kitchen eh!
 
@@ -835,7 +873,7 @@ A preparation cart, for a kitchen eh!
 ```
 
 ## ProductDisplay (POConfig_ProductDisplay)
-
+(not works at moment)
 Base component for any store product display!
 
 ### Requirements
@@ -856,6 +894,7 @@ This component requires a POConfig_RetailObject on the same placeable, the POCon
 ```
 
 ## ReceptionDesk (POConfig_ReceptionDesk)
+(tested and works)
 
 The special security zone keeper used.
 
@@ -873,6 +912,7 @@ The special security zone keeper used.
 ```
 
 ## RemoteAircraftGate (POConfig_RemoteAircraftGate)
+(not tested so far)
 
 A default remote gate that is small.
 
@@ -894,6 +934,7 @@ The default bus pickup for remote buses.
 ```
 
 ## RestUtility (POConfig_RestUtility)
+(tested and works)
 
 Marks the object as available for resting / sitting (e.g. a bench).
 
@@ -912,6 +953,7 @@ Marks the object as available for resting / sitting (e.g. a bench).
 ```
 
 ## RetailCashRegister (POConfig_RetailCashRegister)
+(tested and works)
 
 Used for checking out items bought in a shop or cafe.
 
@@ -929,11 +971,12 @@ Used for checking out items bought in a shop or cafe.
 ```
 
 ## RetailObject (POConfig_RetailObject)
-
+(not works)
 N/A - needs some internal fixes first!
 
 
 ## RetailOverlayDisplay (POConfig_RetailOverlayDisplay)
+(not works)
 
 Can be used to "mask" some spots of your sprite so that agents are rendered under it partially and above it on other parts.
 This will use the first sprite it can find for a given rotation!
@@ -945,6 +988,7 @@ This will use the first sprite it can find for a given rotation!
 ```
 
 ## RoadRamp (POConfig_RoadRamp)
+(not tested so far)
 
 A road ramp for vehicles.
 
@@ -958,6 +1002,7 @@ A road ramp for vehicles.
 
 
 ## RunwayUpgrade (POConfig_RunwayUpgrade)
+(not tested so far)
 
 Sets your placeable as a runway upgrade that can be placed either exactly on the runway `"requiresRunwayPlacement": true` or off the runway with a distance of `maxDistance` and may be placed only once per runway if set to unique.
 
@@ -973,6 +1018,7 @@ Note: If your placeable should be possible to build more than once per runway bu
 ```
 
 ## SecureAreaDivider (POConfig_SecureAreaDivider)
+(tested and works , only has a small bug (see isssue))
 
 Used for the security exit and does what the name suggests.
 
@@ -983,6 +1029,7 @@ Used for the security exit and does what the name suggests.
 ```
 
 ## SecurityRemoteMonitoring (POConfig_SecurityRemoteMonitoring)
+(tested and works)
 
 Remote monitoring station, can be connected to remote bag scanners.
 
@@ -1002,6 +1049,7 @@ Any more than 5 remote scanners will slow down all of them!
 ```
 
 ## SinkUtility (POConfig_SinkUtility)
+(not tested so far)
 
 A normal bathroom sink (this will also spawn the little water splash when used).
 
@@ -1019,6 +1067,7 @@ A normal bathroom sink (this will also spawn the little water splash when used).
 ```
 
 ## StorageShelf (POConfig_StorageShelf)
+(not tested so far)
 
 The normal storage shelf used in deliveries and storage.
 
@@ -1029,6 +1078,7 @@ The normal storage shelf used in deliveries and storage.
 ```
 
 ## TicketingDesk (POConfig_TicketingDesk)
+(tested and works)
 
 This is an advanced version of the ticketing utility, it requires to have a UtilityNetwork component on the placeable!
 
@@ -1046,6 +1096,7 @@ This is an advanced version of the ticketing utility, it requires to have a Util
 ```
 
 ## TicketingUtility (POConfig_TicketingUtility)
+(tested and works)
 
 Your object can give tickets to passengers, helpful for going to security.
 
@@ -1063,6 +1114,7 @@ Your object can give tickets to passengers, helpful for going to security.
 ```
 
 ## ToiletUtility (POConfig_ToiletUtility)
+(not tested so far)
 
 You know, for that time, after pax visited the mexican restaurant and pooped their entire guts out?. 
 
@@ -1081,6 +1133,7 @@ You know, for that time, after pax visited the mexican restaurant and pooped the
 ```
 
 ## ToolboxLocker (POConfig_ToolboxLocker)
+(not tested so far)
 
 Toolbox locker, containing toolboxes which are used by workman to fix stuff.
 
@@ -1092,6 +1145,7 @@ Toolbox locker, containing toolboxes which are used by workman to fix stuff.
 ```
 
 ## TrashContainer (POConfig_TrashContainer)
+(not tested so far)
 
 Marks your placeable to store trash, needed for garbage bins or dumpsters.
 
@@ -1102,6 +1156,7 @@ Marks your placeable to store trash, needed for garbage bins or dumpsters.
 ```
 
 ## TrashUtility (POConfig_TrashUtility)
+(tested and works)
 
 Marks your placeable as "drain" for trash, pax can dump stuff here.
 
@@ -1119,6 +1174,7 @@ Marks your placeable as "drain" for trash, pax can dump stuff here.
 ```
 
 ## VendingMachine (POConfig_VendingMachine)
+(tested and works)
 
 Adds the ability to sell stuff (drinks or food mainly).
 
@@ -1132,7 +1188,7 @@ Adds the ability to sell stuff (drinks or food mainly).
 ```
 
 ## VendorObject (POConfig_VendorObject)
-
+(not works , has a bug , see issues)
 Additional info for a store that is a placeable and has workers.
 
 ```json
