@@ -496,6 +496,8 @@ A door, can be anything you like and may be staff only.
 }
 ```
 
+If you want it as staff ddor , you also need this Config: POConfig_SecureAreaDivide
+
 ## Dumpster (POConfig_Dumpster)
 (not tested so far)
 
