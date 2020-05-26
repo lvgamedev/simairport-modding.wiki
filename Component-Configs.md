@@ -174,6 +174,7 @@ A baggage carousel, it'll auto detect which level is used based on the na.consum
   "requiresStaffType": 0
 }
 ```
+you also need this Config for a Baggage Mod: POConfig_UtilityNetwork
 
 ## BaggageDepot (POConfig_BaggageDepot)
 (tested and works)
@@ -186,6 +187,8 @@ The default baggage depot, only some things may be changed, it'll always use aut
 }
 ```
 
+you also need this Config for a Baggage Mod: POConfig_UtilityNetwork
+
 ## BaggageHub (POConfig_BaggageHub)
 (tested and works)
 
@@ -196,6 +199,7 @@ A baggage hub to sort baggage.
   "$type": "POConfig_BaggageHub, Assembly-CSharp"
 }
 ```
+you also need this Config for a Baggage Mod: POConfig_UtilityNetwork
 
 ## BaggageHubUpgrade (POConfig_BaggageHubUpgrade)
 (tested and works)
