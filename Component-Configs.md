@@ -334,9 +334,22 @@ Default remote bag scanner markers for the front facing:
 ```
 
 ## BodyScannerUtility (POConfig_BodyScannerUtility)
-(not tested so far)
+(tested, and works)(only tested as metal detector)
 
 Body scanner, also functions as a MetalDetector if "Metal" is in it's name.
+
+```json
+{
+  "$type": "POConfig_BodyScannerUtility, Assembly-CSharp",
+  "TimingDisplayCategory": 2,
+  "acceptsQueueGeometry": false,
+  "queueEnabled": true,
+  "concurrency": 1,
+  "staffLimit": -1,
+  "workSortOrder": 100,
+  "requiresStaffType": 0
+}
+```
 
 Default markers:
 ```
@@ -419,18 +432,7 @@ Default markers:
 ]
 ```
 
-```json
-{
-  "$type": "POConfig_BodyScannerUtility, Assembly-CSharp",
-  "TimingDisplayCategory": 2,
-  "acceptsQueueGeometry": false,
-  "queueEnabled": true,
-  "concurrency": 1,
-  "staffLimit": -1,
-  "workSortOrder": 100,
-  "requiresStaffType": 0
-}
-```
+
 
 ## ChristmasTreeLights (POConfig_ChristmasTreeLights)
 (not tested so far)
