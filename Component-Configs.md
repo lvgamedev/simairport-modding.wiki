@@ -3,7 +3,7 @@ This is a list of all available component configs, there's a couple that may not
 A component config broken? Stick an [issue](https://github.com/lvgamedev/simairport-modding/issues) up!
 
 ## AgentFloorPortal (POConfig_AgentFloorPortal)  
-(not tested so far)
+(tested and works , but only with 2x3 tile texture)
 
 A portal from one floor to another (i. e. stairs and escalators)
 
