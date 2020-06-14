@@ -67,7 +67,8 @@ Requirements:
 If you want to present your mod, you can add a preview image. The preview image can be any size, (preferably anything 16:9) but it cannot exceed 1mb. It can have any name you want and can be a .png or a .jpg
 
 Add a new file to your mod folder, on the same level as all the other folders are.
-The file will be `<ModName>.vdf` (replace <ModName> with your mods name) and make sure it's not named `<ModName>.vdf.txt`. (Depending on the OS you use the extension may be missing or they are hidden by default!)
+The file will be `<ModName>.vdf` (replace <ModName> with your mods name) and make sure it's not named `<ModName>.vdf.txt`. Depending on the OS you use the extension may be missing or they are hidden by default!
+(On Windows 8 and newer this can be changed by going to the view tab of the file explorer and ticking the File name extentions box to true.)
 
 This file will define what your mod is to Steam, paste this example into the file and change the items in < >.
 
