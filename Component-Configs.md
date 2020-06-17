@@ -83,7 +83,7 @@ Default markers:
 ```
 
 ## AircraftGate (POConfig_AircraftGate)
-(tested and works)
+(tested and works , but there are still some bugs in)
 
 A normal aircraft gate with no stairs but a jetway.
 
@@ -99,7 +99,7 @@ BaggageSpot , fuelSpot
 
 
 ## AircraftGateSmall (POConfig_AircraftGateSmall)
-(tested and works)
+(tested and works , but there are still some bugs in)
 
 A small aircraft gate with stairs only.
 
@@ -111,7 +111,7 @@ A small aircraft gate with stairs only.
 ```
 
 ## ArcadeGameUtility (POConfig_ArcadeGameUtility)
-(tested and works, only is not accepted alone in the arcade zone)
+(tested and works, but with a Bug: only is not accepted alone in the arcade zone)
 
 Makes your placeable an arcade so pax can have fun!
 
@@ -191,7 +191,7 @@ The default baggage depot, only some things may be changed, it'll always use aut
 you also need this Config for a Baggage Mod: POConfig_UtilityNetwork
 
 ## BaggageHub (POConfig_BaggageHub)
-(tested and works)
+(tested and works , only at small Hubs the upgrade not works)
 
 A baggage hub to sort baggage.
 
@@ -203,7 +203,7 @@ A baggage hub to sort baggage.
 you also need this Config for a Baggage Mod: POConfig_UtilityNetwork
 
 ## BaggageHubUpgrade (POConfig_BaggageHubUpgrade)
-(tested and works)
+(not works at moment)
 
 An upgrade for the hub (may not be useful since there's no code for more upgrades atm).
 
@@ -334,7 +334,7 @@ Default remote bag scanner markers for the front facing:
 ```
 
 ## BodyScannerUtility (POConfig_BodyScannerUtility)
-(tested, and works)(only tested as metal detector)
+(tested, and works as metal detector)(as bodyscanner it not works)
 
 Body scanner, also functions as a MetalDetector if "Metal" is in it's name.
 
@@ -1086,7 +1086,7 @@ Used for the security exit and does what the name suggests.
 ```
 
 ## SecurityRemoteMonitoring (POConfig_SecurityRemoteMonitoring)
-(tested and works)
+(tested and works , but only with staff)
 
 Remote monitoring station, can be connected to remote bag scanners.
 
@@ -1106,7 +1106,7 @@ Any more than 5 remote scanners will slow down all of them!
 ```
 
 ## SinkUtility (POConfig_SinkUtility)
-(not tested so far)
+(not tested so far , still needs some markers)
 
 A normal bathroom sink (this will also spawn the little water splash when used).
 
@@ -1171,7 +1171,7 @@ Your object can give tickets to passengers, helpful for going to security.
 ```
 
 ## ToiletUtility (POConfig_ToiletUtility)
-(not tested so far)
+(not tested so far , still needs some markers)
 
 You know, for that time, after pax visited the mexican restaurant and pooped their entire guts out?. 
 
