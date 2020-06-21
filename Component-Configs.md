@@ -979,6 +979,9 @@ A default remote gate that is small.
 }
 ```
 
+You need for AircraftGates a lot of markers:
+center , taxi1 , taxi2 , taxi3(maybe at bigger gates) , connector , pax_spawn , door , text , inside , offgate1 , stairsMin , stairsMax ,BaggageSpot , fuelSpot  like at the normal gate  +  some more markers for the bus:  busSpot1 , busSpot2 , busSpot3 , busSpot4 , busEntryPos , busExitPos  
+
 ## RemoteBusPickup (POConfig_RemoteBusPickup)
 (tested and works)
 
