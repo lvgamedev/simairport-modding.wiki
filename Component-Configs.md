@@ -431,7 +431,7 @@ Default markers:
   }
 ]
 ```
-
+For Bodyscanners  you also need the marker   "scan" 
 
 
 ## ChristmasTreeLights (POConfig_ChristmasTreeLights)
