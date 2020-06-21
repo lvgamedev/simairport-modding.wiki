@@ -1191,7 +1191,7 @@ You know, for that time, after pax visited the mexican restaurant and pooped the
   "requiresStaffType": 0
 }
 ```
-and you need recivertype2 for the pax + the marker:  "seat" , and for the door a extra sprite
+and you need recivertype2 for the pax + the marker:  "seat" with recivertype 3 , and for the door a extra sprite
 
 ## ToolboxLocker (POConfig_ToolboxLocker)
 (not tested so far)
