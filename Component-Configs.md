@@ -1174,7 +1174,7 @@ Your object can give tickets to passengers, helpful for going to security.
 ```
 
 ## ToiletUtility (POConfig_ToiletUtility)
-(not tested so far , still needs some markers)
+(not tested so far)
 
 You know, for that time, after pax visited the mexican restaurant and pooped their entire guts out?. 
 
@@ -1191,6 +1191,7 @@ You know, for that time, after pax visited the mexican restaurant and pooped the
   "requiresStaffType": 0
 }
 ```
+and you need recivertype2 for the pax + the marker:  "seat" , and for the door a extra sprite
 
 ## ToolboxLocker (POConfig_ToolboxLocker)
 (not tested so far)
