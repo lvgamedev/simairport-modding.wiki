@@ -323,6 +323,7 @@ Default remote bag scanner markers for the front facing:
 {
   "$type": "POConfig_BagScannerUtility, Assembly-CSharp",
   "isRemote": false,
+  "maskSprite": "myMaskName",
   "TimingDisplayCategory": 2,
   "acceptsQueueGeometry": false,
   "queueEnabled": true,
