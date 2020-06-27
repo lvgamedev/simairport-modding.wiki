@@ -17,6 +17,7 @@ Bitmasked sprites are only needed for materials that are used like walls where i
   "renderLayer": 0, <-- What layer to render the texture on (0 = Under Pax, 5+ = Over Pax)
   "isIndoors": true,
   "isWalkable": true, <-- Do pax see this as a floor?
+  "isWalkableSecureOutside": false, <-- Can this be used by pax outside when the sector is secure.
   "isUtilities": false,
   "canBeWarped": true,
   "Sprite": "Carpet_01C", 
