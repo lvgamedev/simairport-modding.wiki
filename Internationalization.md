@@ -27,4 +27,4 @@ Example mod xml:
 <Olaf>
 ```
 
-The key for this example bench would be `MyMod.myBenchCustomName`.
+The key for this example bench would be `Olaf.MyMod.myBenchCustomName`.
