@@ -98,6 +98,7 @@ center , taxi1 , taxi2 , connector , pax_spawn , door , text , inside , offgate1
 BaggageSpot , fuelSpot 
 
 
+
 ## AircraftGateSmall (POConfig_AircraftGateSmall)
 (tested and works , but there are still some bugs in)
 
@@ -112,6 +113,11 @@ A small aircraft gate with stairs only.
 You need for AircraftGates a lot of markers:
 center , taxi1 , taxi2 , connector , pax_spawn , door , text , inside , offgate1 , stairsMin , stairsMax , 
 BaggageSpot , fuelSpot 
+
+The Sprites for the jetbride :
+"JetBridgeAirportConnect" - the part at the airport that doesn't move
+"JetBridgeArm" - the arm
+"JetBridgePlaneConnect" - the small thing at the end that actually connects to the airplane
 
 ## ArcadeGameUtility (POConfig_ArcadeGameUtility)
 (tested and works, but with a Bug: only is not accepted alone in the arcade zone)
