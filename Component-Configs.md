@@ -339,9 +339,10 @@ Default remote bag scanner markers for the front facing:
   "requiresStaffType": 0
 }
 ```
+you also need a second sprite(texture) for the mask , that the texture is infront of the trays at the scanning part
 
 ## BodyScannerUtility (POConfig_BodyScannerUtility)
-(tested, and works as metal detector)(as bodyscanner it not works)
+(tested, and works as metal detector)(as bodyscanner it just works in edge))
 
 Body scanner, also functions as a MetalDetector if "Metal" is in it's name.
 
