@@ -1256,13 +1256,19 @@ Adds the ability to sell stuff (drinks or food mainly).
 ```
 
 ## VendorObject (POConfig_VendorObject)
-(not works , has a bug , see issues)
+(not tested so far)
 
 Additional info for a store that is a placeable and has workers.
 
 ```json
 {
-  "$type": "POConfig_VendorObject, Assembly-CSharp",
-  "WorkerName": "Bartender"
-}
+      "$type": "POConfig_VendorObject, Assembly-CSharp",
+      "WorkerName": "Bartender",
+      "name": "VendorObject",
+      "hideFlags": 0
+    },
 ```
+and you need this markers: workerMax , worker min and workerCR 
+
+it also needs this other configs:  POConfig_VendingMachine , POConfig_Emitter , POConfig_HungerUtility
+a example is at closed issues at Nr. 68  (there all down)
