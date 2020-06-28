@@ -797,7 +797,7 @@ A chair to sit on, but one that also qualifies for meetings.
 ```
 
 ## MovingWalkway (POConfig_MovingWalkway)
-(not tested so far)
+(not works at moment)
 
 The one and only, this one may be hard to customize!
 
