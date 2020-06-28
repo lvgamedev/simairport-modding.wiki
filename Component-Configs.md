@@ -175,6 +175,9 @@ A baggage carousel, it'll auto detect which level is used based on the na.consum
   "requiresStaffType": 0
 }
 ```
+you need this markers: path0 , path1 , path2 , path3 , path4 , path5 , fp.otherside.min , fp.otherside.max  +  na.consumer
+and it needs a second sprite(texture) for the level down , for the consumer
+
 you also need this Config for a Baggage Mod: POConfig_UtilityNetwork
 
 ## BaggageDepot (POConfig_BaggageDepot)
