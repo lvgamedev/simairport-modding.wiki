@@ -94,7 +94,7 @@ A normal aircraft gate with no stairs but a jetway.
 }
 ```
 You need for AircraftGates a lot of markers:
-center , taxi1 , taxi2 , connector , pax_spawn , door , text , inside , offgate1 , stairsMin , stairsMax , 
+center , taxi1 , taxi2 , connector , pax_spawn , door , text , inside , offgate1 , 
 BaggageSpot , fuelSpot 
 
 
@@ -109,6 +109,9 @@ A small aircraft gate with stairs only.
   "validatedLevel": 0
 }
 ```
+You need for AircraftGates a lot of markers:
+center , taxi1 , taxi2 , connector , pax_spawn , door , text , inside , offgate1 , stairsMin , stairsMax , 
+BaggageSpot , fuelSpot 
 
 ## ArcadeGameUtility (POConfig_ArcadeGameUtility)
 (tested and works, but with a Bug: only is not accepted alone in the arcade zone)
