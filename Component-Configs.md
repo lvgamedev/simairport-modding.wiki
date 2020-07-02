@@ -102,6 +102,10 @@ The Sprites for the jetbride :
 "JetBridgeArm" - the arm
 "JetBridgePlaneConnect" - the small thing at the end that actually connects to the airplane
 
+spawn => inside     with this markers you can create the walking way of the pax
+
+You need 2 sprites for a Gate  (1. gate + 2. that what is to see on the taxiway)
+
 ## AircraftGateSmall (POConfig_AircraftGateSmall)
 (tested and works , but there are still some bugs in)
 
@@ -116,6 +120,10 @@ A small aircraft gate with stairs only.
 You need for AircraftGates a lot of markers:
 center , taxi1 , taxi2 , connector , pax_spawn , door , text , inside , offgate1 , stairsMin , stairsMax , 
 BaggageSpot , fuelSpot 
+
+spawn => paxbottomstairs => inside     with this markers you can create the walking way of the pax
+
+You need 2 sprites for a Gate  (1. gate + 2. that what is to see on the taxiway)
 
 ## ArcadeGameUtility (POConfig_ArcadeGameUtility)
 (tested and works, but with a Bug: only is not accepted alone in the arcade zone)
