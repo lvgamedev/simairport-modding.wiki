@@ -179,7 +179,7 @@ Rotate types set how many rotations are needed to completely represent an object
 
 ```
 None = 4   | No rotation.
-Type1 = 0  | 1 Sprite - Front
+Type1 = 0  | 1 Sprite - Top down view               : Images are achieved by 90° rotation of the sprite.
 Type2 = 2  | 2 Sprites - Front, Left                : Right is obtained by flipping Left horizontally. Back is the same as Front.
 Type3 = 1  | 3 Sprites - Front, Left, Back          : Right is obtained by flipping Left horizontally.
 Type4 = 5  | 4 Sprites - Front, Left, Back, Right
