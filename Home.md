@@ -4,7 +4,7 @@
 Hello and welcome to the SimAirport Modding Wiki!
 We hope you find all the documented infomation here useful and easy to use :)
 
-If you have an improvement or if something isn't quite right about the wiki, feel free to ping @**joscha999**#8860 on the [Discord hub.](https://discord.gg/tj2sfp4)
+If you have an improvement or if something isn't quite right about the wiki, feel free to ping @**joscha999**#8860 on the [Discord hub.](https://discord.gg/ShqSSEK)
 
 Want to start modding, check the [basics of modding](https://github.com/lvgamedev/simairport-modding/wiki/Basics-of-modding) page.
 
