@@ -12,6 +12,10 @@ Link to guide: [https://steamcommunity.com/sharedfiles/filedetails/?id=162377497
 
 A script mod template for visual studio 2019, install at `Documents\Visual Studio 2019\Templates\ProjectTemplates`
 
-Sent in by [Cal3432](https://github.com/cal3432)
+Sent in by [diabolical17(richncal)](https://github.com/diabolical17)
 
 Link to download: [http://www.mediafire.com/file/s4vhc6le7m9awxj/SimAirport_Script_Mod.zip/file](http://www.mediafire.com/file/s4vhc6le7m9awxj/SimAirport_Script_Mod.zip/file)
+
+#### LV Community Modding Studio
+
+Coming soon. Follow progress @ [the github repository.](https://github.com/diabolical17/lvstudio)
