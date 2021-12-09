@@ -44,9 +44,7 @@ namespace SimAirport_Script_Mod_Example
 
         public override void OnTick()
         {
-           // What the game does every tick. 1 tick = ten millionth of a second
-           // Usually, place your if key down stuff in here.
-           // You can pause this with Thread.Sleep();
+           // Called once per frame
         } 
     }
 }
