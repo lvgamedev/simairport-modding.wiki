@@ -528,7 +528,8 @@ Dumpster, takes garbage and is cleared when the truck comes around for pickup.
 
 ```json
 {
-  "$type": "POConfig_Dumpster, Assembly-CSharp"
+  "$type": "POConfig_Dumpster, Assembly-CSharp",
+  "Capacity": 10
 }
 ```
 
