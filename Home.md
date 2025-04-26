@@ -10,10 +10,6 @@ Want to start modding, check the [basics of modding](https://github.com/lvgamede
 
 If you want to start script modding after you have learned object mods and other types of mods, check out the [scripting](https://github.com/lvgamedev/simairport-modding/wiki/Scripts) page.
 
-If you want to see a fully working mod and use it as a template. Download the example mod made by [NAL](https://github.com/NALStudio):
-
-[<img src="https://img.shields.io/badge/%20-Download%20-blue" style="height: 132px"/>](http://www.mediafire.com/file/yarabtd5gzbbamb/EXAMPLE_MOD.zip/file)
-
 
 ## Additional Help
 
